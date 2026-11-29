@@ -381,3 +381,9 @@
 - 新サイト: fuel-calc(燃費・ガソリン代・移動コストの計算ツール)
 - 追加: 9ページ(index, economy, cost, trip, compare, formulas, factors, pitfalls, terms, faq のうち解説含む計10ファイル)
 - 確認: Python基準実装とJSをnodeで300件比較し不一致0、build.py エラーなし(587ページ生成)、docs内の内部リンク切れ0
+
+## 2026-11-29
+- ITパスポート: evm-spi-cpi(EVMの指標)、stakeholder-communication-plan(ステークホルダ管理とコミュニケーション計画)
+- AWS: aws-sagemaker-overview(SageMakerの概要)
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(590ページ生成)、docs内の内部リンク切れ0(search.html除く)
