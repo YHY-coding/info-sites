@@ -387,3 +387,9 @@
 - AWS: aws-sagemaker-overview(SageMakerの概要)
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(590ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-11-30
+- ITパスポート: procurement-bidding-types(調達の種類)、system-audit-procedure(システム監査の手順)
+- AWS: aws-bedrock-genai(Bedrockの概要と生成AI)
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(594ページ生成)、docs内の内部リンク切れ0(search.html除く)
