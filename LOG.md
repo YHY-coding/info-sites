@@ -393,3 +393,9 @@
 - AWS: aws-bedrock-genai(Bedrockの概要と生成AI)
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(594ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-01
+- ITパスポート: internal-control-six-elements(内部統制の6つの基本的要素)、security-policy-three-layers(情報セキュリティポリシーの3階層)
+- AWS: aws-ai-services-overview(Rekognition・Comprehend・Polly・Transcribe・Translateの使い分け)
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(597ページ生成)、docs内の内部リンク切れ0(search.html除く)
