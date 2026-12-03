@@ -399,3 +399,9 @@
 - AWS: aws-ai-services-overview(Rekognition・Comprehend・Polly・Transcribe・Translateの使い分け)
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(597ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-03
+- ITパスポート: isms-pdca(ISMSとPDCA)、bcm-vs-bcp(BCMとBCPの違い)
+- AWS: aws-data-transfer-pricing(AWSのデータ転送料金の考え方)
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(600ページ生成)、docs内の内部リンク切れ0(search.html除く)
