@@ -192,9 +192,9 @@
 | A54 | Bedrockの概要と生成AI | 完了(2026-11-30) |
 | A55 | Rekognition・Comprehend・Polly・Transcribe・Translate | 完了(2026-12-01) |
 | A56 | AWSのデータ転送料金の考え方 | 完了(2026-12-03) |
-| A57 | 無料利用枠の種類 | 未着手 |
-| A58 | Savings Plansの種類 | 未着手 |
-| A59 | Trusted Advisorのチェック項目 | 未着手 |
+| A57 | 無料利用枠の種類 | 完了(2026-12-04) |
+| A58 | Savings Plansの種類 | 完了(2026-12-04) |
+| A59 | Trusted Advisorのチェック項目 | 完了(2026-12-04) |
 | A60 | Cost ExplorerとBudgets | 未着手 |
 | A61 | Cost and Usage Report | 未着手 |
 | A62 | サポートプランの比較(深掘り) | 未着手 |

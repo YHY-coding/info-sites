@@ -405,3 +405,9 @@
 - AWS: aws-data-transfer-pricing(AWSのデータ転送料金の考え方)
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(600ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-04
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-free-tier-types(無料利用枠の種類)、aws-savings-plans-types(Savings Plansの種類)、aws-trusted-advisor-checks(Trusted Advisorのチェック項目)
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(603ページ生成)、docs内の内部リンク切れ0(search.html除く)
