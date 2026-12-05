@@ -16,7 +16,7 @@ UNITS = [
       "SageMakerは、自分でモデルを作って運用する基盤。Bedrockは、できあがった基盤モデルを呼び出して使う、という違いで整理する"],
      ["「生成AIの基盤モデルをAPIで使う」と来たらBedrock、と対応づける",
       "モデルを自分で作るSageMakerと、既存の基盤モデルを使うBedrockを区別する"],
-     [("aws-sagemaker-overview", "SageMakerの概要"), ("genai", "生成AIとハルシネーション・基盤モデル")],
+     [("aws-sagemaker-overview", "SageMakerの概要")],
      [("複数の基盤モデルを、APIで呼び出して生成AIのアプリに使えるAWSのサービスは。", "Amazon Bedrock"),
       ("大量のデータで事前に学習された、さまざまな用途に使える大規模なモデルを何というか。", "基盤モデル")]),
 ]

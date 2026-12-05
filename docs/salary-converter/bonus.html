@@ -1,0 +1,40 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>賞与込みの年収の計算</title><meta name="description" content="月給と賞与(月給の何か月分か)から、賞与込みの年収と時給換算を計算します。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/salary-converter/bonus.html"><meta property="og:title" content="賞与込みの年収の計算"><meta property="og:description" content="月給と賞与(月給の何か月分か)から、賞与込みの年収と時給換算を計算します。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/salary-converter/bonus.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">時給・日給・月給・年収の換算ツール</a><nav><a href="convert.html">相互換算</a><a href="annual.html">年収から時給</a><a href="bonus.html">賞与込み年収</a><a href="compare.html">条件の比較</a><a href="formulas.html">式の解説</a><a href="assumptions.html">前提の置き方</a><a href="pitfalls.html">間違いやすい点</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>賞与込みの年収の計算</h1><p>賞与を「月給の何か月分」で入力すると、年収と時給換算が分かります。</p><div class='card'><label>月給(円) <input id='m' type='number' value='250000' min='0' step='any'></label><br><label>賞与(月給の何か月分) <input id='b' type='number' value='2' min='0' step='any'></label><br><label>1日の労働時間(時間) <input id='hpd' type='number' value='8' min='0' step='any'></label><br><label>1か月の労働日数(日) <input id='dpm' type='number' value='20' min='0' step='any'></label><br><label>1年の給与月数(か月) <input id='mon' type='number' value='12' min='0' step='any'></label><br><br><button id='btn'>計算する</button></div><div id='out' class='card'></div><p class='note'>賞与の有無や金額は、会社の規定や業績で決まります。支給が約束されていない場合は、年収に含めない見方もあります。契約書や就業規則で確認してください。</p><script>
+function hourlyToAll(h,hpd,dpm,mon){var d=h*hpd,m=d*dpm;return {hourly:h,daily:d,monthly:m,annual:m*mon}}
+function dailyToAll(d,hpd,dpm,mon){return hourlyToAll(d/hpd,hpd,dpm,mon)}
+function monthlyToAll(m,hpd,dpm,mon){return hourlyToAll(m/dpm/hpd,hpd,dpm,mon)}
+function annualToAll(a,hpd,dpm,mon){return hourlyToAll(a/mon/dpm/hpd,hpd,dpm,mon)}
+function annualWithBonus(m,mon,b){return m*mon+m*b}
+function bonusEquivHourly(m,mon,b,hpd,dpm){return annualWithBonus(m,mon,b)/mon/dpm/hpd}
+function diffPct(a,b){return (a-b)/b*100}
+function fmt(x){if(!isFinite(x))return '-';return (Math.round(x*100)/100).toLocaleString('ja-JP',{maximumFractionDigits:2})}
+function yen(x){return Math.round(x).toLocaleString('ja-JP')+'円'}
+function $(id){return document.getElementById(id)}
+function tbl(r){return '<table><tr><th>時給</th><td>'+yen(r.hourly)+'</td></tr><tr><th>日給</th><td>'+yen(r.daily)+'</td></tr><tr><th>月給</th><td>'+yen(r.monthly)+'</td></tr><tr><th>年収(賞与なし)</th><td><span class="big">'+yen(r.annual)+'</span></td></tr></table>'}
+if(typeof module!=='undefined')module.exports={hourlyToAll:hourlyToAll,dailyToAll:dailyToAll,monthlyToAll:monthlyToAll,annualToAll:annualToAll,annualWithBonus:annualWithBonus,bonusEquivHourly:bonusEquivHourly,diffPct:diffPct};
+
+if(typeof document!=='undefined'){
+function run(){var m=parseFloat($('m').value),mon=parseFloat($('mon').value),b=parseFloat($('b').value),hpd=parseFloat($('hpd').value),dpm=parseFloat($('dpm').value);
+if(!(m>=0)||!(mon>0)||!(b>=0)||!(hpd>0)||!(dpm>0)){$('out').textContent='入力を確認してください(賞与は0以上のか月数)';return}
+$('out').innerHTML='<table><tr><th>月給のみの年収</th><td>'+yen(m*mon)+'</td></tr><tr><th>賞与(月給'+fmt(b)+'か月分)</th><td>'+yen(m*b)+'</td></tr><tr><th>賞与込みの年収</th><td><span class="big">'+yen(annualWithBonus(m,mon,b))+'</span></td></tr><tr><th>時給換算</th><td>'+yen(bonusEquivHourly(m,mon,b,hpd,dpm))+'</td></tr></table>'}
+$('btn').onclick=run;run()}
+</script></main>
+<footer><p>本サイトの計算結果は概算・目安です。実際の給与は、就業規則・雇用契約・各種手当・控除などで決まります。金額や制度の細部は、雇用契約書や勤務先、公式の情報で確認してください。表示される金額は、特に断りがなければ税金などを引く前の額面です。入力した数値は、ブラウザの中だけで計算され、送信されません。</p><p>最終更新: 2026-12-05</p></footer></body></html>
