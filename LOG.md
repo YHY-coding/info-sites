@@ -411,3 +411,9 @@
 - AWS: aws-free-tier-types(無料利用枠の種類)、aws-savings-plans-types(Savings Plansの種類)、aws-trusted-advisor-checks(Trusted Advisorのチェック項目)
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(603ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-05
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-cost-explorer-budgets(Cost ExplorerとBudgets)、aws-cur-cost-usage-report(Cost and Usage Report)、aws-support-plans-compare(サポートプランの比較)
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(607ページ生成)、docs内の内部リンク切れ0(search.html除く)

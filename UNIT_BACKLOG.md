@@ -195,9 +195,9 @@
 | A57 | 無料利用枠の種類 | 完了(2026-12-04) |
 | A58 | Savings Plansの種類 | 完了(2026-12-04) |
 | A59 | Trusted Advisorのチェック項目 | 完了(2026-12-04) |
-| A60 | Cost ExplorerとBudgets | 未着手 |
-| A61 | Cost and Usage Report | 未着手 |
-| A62 | サポートプランの比較(深掘り) | 未着手 |
+| A60 | Cost ExplorerとBudgets | 完了(2026-12-05) |
+| A61 | Cost and Usage Report | 完了(2026-12-05) |
+| A62 | サポートプランの比較(深掘り) | 完了(2026-12-05) |
 | A63 | AWS Marketplaceとは | 未着手 |
 | A64 | AWS Well-Architectedの6本柱(深掘り) | 未着手 |
 | A65 | クラウド導入フレームワークの観点(深掘り) | 未着手 |
