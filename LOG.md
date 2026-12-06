@@ -422,3 +422,9 @@
 - 追加サイト: salary-converter(時給・日給・月給・年収の換算ツール) 10ページ(index/convert/annual/bonus/compare/formulas/assumptions/pitfalls/terms/faq)
 - 確認: build.py エラーなし(617ページ生成)、Python基準実装とブラウザJSの結果が node で一致(200ケース・不一致0)、docs内の内部リンク切れ0
 - 付随修正: AWS単元2件の他資格単元への切れたrelated参照(aws-sagemaker-overview, aws-bedrock-genai)を削除
+
+## 2026-12-06
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-marketplace-overview(AWS Marketplaceとは)、aws-well-architected-six-pillars(Well-Architectedの6本柱)、aws-caf-perspectives(クラウド導入フレームワークの観点)
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(620ページ生成)、docs内の内部リンク切れ0(search.html除く)
