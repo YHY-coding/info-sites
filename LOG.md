@@ -428,3 +428,9 @@
 - AWS: aws-marketplace-overview(AWS Marketplaceとは)、aws-well-architected-six-pillars(Well-Architectedの6本柱)、aws-caf-perspectives(クラウド導入フレームワークの観点)
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(620ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-07
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-seven-rs-deepdive(移行の7つのR)、aws-region-sovereignty(グローバルインフラとデータ主権)、aws-availability-design(可用性と耐障害性の設計の考え方)
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(623ページ生成)、docs内の内部リンク切れ0(search.html除く)
