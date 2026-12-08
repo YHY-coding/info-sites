@@ -434,3 +434,9 @@
 - AWS: aws-seven-rs-deepdive(移行の7つのR)、aws-region-sovereignty(グローバルインフラとデータ主権)、aws-availability-design(可用性と耐障害性の設計の考え方)
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(623ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-08
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-security-best-practices(セキュリティのベストプラクティス概要)、aws-outposts-local-zones-wavelength(Outposts・Local Zones・Wavelength)、aws-health-dashboard(AWS Health Dashboard)。A70・A71はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(627ページ生成)、docs内の内部リンク切れ0(search.html除く)
