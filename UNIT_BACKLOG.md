@@ -207,3 +207,6 @@
 | A69 | セキュリティのベストプラクティス概要 | 完了(2026-12-08) |
 | A70 | Outposts・Local Zones・Wavelengthの違い | 完了(2026-12-08) |
 | A71 | AWS Health Dashboardの役割 | 完了(2026-12-08) |
+| A72 | WorkSpacesとAppStream 2.0(仮想デスクトップとアプリ配信) | 完了(2026-12-10) |
+| A73 | AWS Amplifyとフロントエンド開発 | 完了(2026-12-10) |
+| A74 | AWS Directory Serviceの考え方 | 完了(2026-12-10) |

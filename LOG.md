@@ -440,3 +440,9 @@
 - AWS: aws-security-best-practices(セキュリティのベストプラクティス概要)、aws-outposts-local-zones-wavelength(Outposts・Local Zones・Wavelength)、aws-health-dashboard(AWS Health Dashboard)。A70・A71はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(627ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-10
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-workspaces-appstream(WorkSpacesとAppStream 2.0)、aws-amplify-frontend(AWS Amplify)、aws-directory-service(Directory Service)。A72〜A74はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(630ページ生成)、docs内の内部リンク切れ0(search.html除く)
