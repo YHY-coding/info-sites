@@ -210,3 +210,6 @@
 | A72 | WorkSpacesとAppStream 2.0(仮想デスクトップとアプリ配信) | 完了(2026-12-10) |
 | A73 | AWS Amplifyとフロントエンド開発 | 完了(2026-12-10) |
 | A74 | AWS Directory Serviceの考え方 | 完了(2026-12-10) |
+| A75 | 開発者向けツール群(CodeBuild・CodeDeploy・CodePipeline) | 完了(2026-12-11) |
+| A76 | AWS IoT Coreとデバイス接続 | 完了(2026-12-11) |
+| A77 | Amazon Connectとクラウド型コンタクトセンター | 完了(2026-12-11) |
