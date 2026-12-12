@@ -213,3 +213,6 @@
 | A75 | 開発者向けツール群(CodeBuild・CodeDeploy・CodePipeline) | 完了(2026-12-11) |
 | A76 | AWS IoT Coreとデバイス接続 | 完了(2026-12-11) |
 | A77 | Amazon Connectとクラウド型コンタクトセンター | 完了(2026-12-11) |
+| A78 | Snowファミリー(オフラインでの大量データ移行) | 完了(2026-12-12) |
+| A79 | DataSyncとTransfer Family | 完了(2026-12-12) |
+| A80 | AWS Certificate Manager(ACM) | 完了(2026-12-12) |

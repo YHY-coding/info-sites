@@ -452,3 +452,9 @@
 - AWS: aws-code-family(CodeBuild・CodeDeploy・CodePipeline)、aws-iot-core(AWS IoT Core)、aws-amazon-connect(Amazon Connect)。A75〜A77はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(633ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-12
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-snow-family(Snowファミリー)、aws-datasync-transfer-family(DataSyncとTransfer Family)、aws-certificate-manager(ACM)。A78〜A80はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(636ページ生成)、docs内の内部リンク切れ0(search.html除く)
