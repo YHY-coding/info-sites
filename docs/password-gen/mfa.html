@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>二段階認証の考え方</title><meta name="description" content="パスワードに加えて、もう一段の確認を行う二段階認証の考え方と、種類ごとの特徴を一般論として整理しました。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/password-gen/mfa.html"><meta property="og:title" content="二段階認証の考え方"><meta property="og:description" content="パスワードに加えて、もう一段の確認を行う二段階認証の考え方と、種類ごとの特徴を一般論として整理しました。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/password-gen/mfa.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">パスワード生成ツールと安全なパスワードの考え方</a><nav><a href="generate.html">生成</a><a href="entropy.html">強さの計算</a><a href="table.html">長さと文字種の早見表</a><a href="basics.html">基本の考え方</a><a href="mistakes.html">やりがちな間違い</a><a href="manager.html">管理の方法</a><a href="mfa.html">二段階認証</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>二段階認証の考え方</h1><p>二段階認証(多要素認証)は、パスワードに加えて、別の確認方法を組み合わせる仕組みです。パスワードが漏れても、すぐには不正にログインされにくくなります。</p><h2>確認の3つの種類</h2><table><tr><th>種類</th><th>例</th></tr><tr><td>知っているもの</td><td>パスワード、暗証番号</td></tr><tr><td>持っているもの</td><td>スマートフォン、セキュリティキー</td></tr><tr><td>自分自身の特徴</td><td>指紋、顔</td></tr></table><p>異なる種類を組み合わせるのが基本の考え方です。</p><h2>よくある方法</h2><ul><li><strong>認証アプリ</strong>: 一定時間ごとに変わる数字を表示するアプリ</li><li><strong>SMSなどで届く確認コード</strong>: 手軽ですが、電話番号の乗っ取りなどの注意点があります</li><li><strong>セキュリティキー</strong>: 専用の機器を使う方法</li><li><strong>バックアップコード</strong>: 端末をなくしたときの予備</li></ul><h2>設定するときの注意</h2><ul><li>バックアップコードは、安全な場所に保管してください。</li><li>機種変更や紛失のときの復旧の方法を、事前に確認しておきましょう。</li><li>メールアカウントなど、ほかの登録の入り口になるものから、優先して設定すると効果的です。</li></ul><p class='note'>対応している方法や設定手順は、サービスごとに異なります。公式の案内で確認してください。</p></main>
+<footer><p>本サイトの結果は概算・目安です。強さの数値は、文字がまったくランダムに選ばれたと仮定した理論上の値で、実際の安全性を保証するものではありません。サービスごとのパスワードの規則(長さ・使える記号など)は、各サービスの公式の案内で確認してください。パスワードの生成も強さの計算も、ブラウザの中だけで行われ、入力や結果は送信されません。</p><p>最終更新: 2026-12-12</p></footer></body></html>

@@ -1,0 +1,38 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>パスワードの強さの計算|ビット数と推定時間</title><meta name="description" content="パスワードの長さと文字の種類の数から、理論上の強さ(ビット数)と、仮定した試行回数での平均時間を計算します。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/password-gen/entropy.html"><meta property="og:title" content="パスワードの強さの計算|ビット数と推定時間"><meta property="og:description" content="パスワードの長さと文字の種類の数から、理論上の強さ(ビット数)と、仮定した試行回数での平均時間を計算します。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/password-gen/entropy.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">パスワード生成ツールと安全なパスワードの考え方</a><nav><a href="generate.html">生成</a><a href="entropy.html">強さの計算</a><a href="table.html">長さと文字種の早見表</a><a href="basics.html">基本の考え方</a><a href="mistakes.html">やりがちな間違い</a><a href="manager.html">管理の方法</a><a href="mfa.html">二段階認証</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>パスワードの強さの計算</h1><p>文字がまったくランダムに選ばれたと仮定して、長さと文字の種類の数から強さを求めます。人が考えた単語や規則的な文字列には当てはまりません(<a href='basics.html'>基本の考え方</a>)。</p><div class='card'><label>長さ(文字数) <input id='len' type='number' value='12' min='1' step='1'></label><br><label>文字の種類の数 <input id='n' type='number' value='62' min='2' step='1'></label><br><label>1秒あたりの試行回数(仮定) <input id='rate' type='number' value='1000000000' min='1' step='any'></label><br><br><button id='btn'>計算する</button></div><div id='out' class='card'></div><p class='note'>文字の種類の数の目安: 英小文字のみ26、英小文字+数字36、英大小文字+数字62。試行回数は説明用の仮定で、実際の攻撃の条件は状況により大きく異なります。</p><script>
+var LOWER='abcdefghijklmnopqrstuvwxyz',UPPER='ABCDEFGHIJKLMNOPQRSTUVWXYZ',DIGIT='0123456789',SYMBOL='!#$%&*+-=?@^_',AMBIG='O0oIl1';
+function buildPool(lo,up,di,sy,na){var s=(lo?LOWER:'')+(up?UPPER:'')+(di?DIGIT:'')+(sy?SYMBOL:'');if(na){var t='';for(var i=0;i<s.length;i++){if(AMBIG.indexOf(s[i])<0)t+=s[i]}s=t}return s}
+function genPassword(length,pool,nextByte){var n=pool.length,limit=256-256%n,out='';while(out.length<length){var b=nextByte();if(b<limit)out+=pool[b%n]}return out}
+function entropyBits(length,n){return length*Math.log(n)/Math.LN2}
+function avgGuessSeconds(bits,rate){return Math.pow(2,bits-1)/rate}
+function humanTime(sec){var u=[['年',365*86400],['日',86400],['時間',3600],['分',60],['秒',1]];if(sec<1)return '1秒未満';if(sec>=1e15*365*86400)return '桁が大きすぎるため省略(事実上、尽きない水準)';for(var i=0;i<u.length;i++){if(sec>=u[i][1]){var x=sec/u[i][1];if(x>=1e9)return '約'+x.toExponential(2)+u[i][0];return Math.round(x).toLocaleString('ja-JP')+u[i][0]}}return '1秒未満'}
+function $(id){return document.getElementById(id)}
+function strengthLabel(b){return b<40?'弱い':b<60?'やや弱い':b<80?'ふつう':b<100?'強い':'とても強い'}
+if(typeof module!=='undefined')module.exports={buildPool:buildPool,genPassword:genPassword,entropyBits:entropyBits,avgGuessSeconds:avgGuessSeconds,humanTime:humanTime};
+
+if(typeof document!=='undefined'){
+function run(){var len=parseFloat($('len').value),n=parseFloat($('n').value),rate=parseFloat($('rate').value);
+if(!(len>=1)||!(n>=2)||!(rate>0)){$('out').textContent='長さは1以上、文字の種類は2以上、試行回数は0より大きい数を入力してください';return}
+var b=entropyBits(len,n),t=avgGuessSeconds(b,rate);
+$('out').innerHTML='<table><tr><th>理論上の強さ</th><td><span class="big">'+(Math.round(b*10)/10)+' ビット</span></td></tr><tr><th>組み合わせの数</th><td>約 2<sup>'+Math.round(b)+'</sup></td></tr><tr><th>平均して当たるまでの時間(仮定)</th><td>'+humanTime(t)+'</td></tr></table>'}
+$('btn').onclick=run;run()}
+</script></main>
+<footer><p>本サイトの結果は概算・目安です。強さの数値は、文字がまったくランダムに選ばれたと仮定した理論上の値で、実際の安全性を保証するものではありません。サービスごとのパスワードの規則(長さ・使える記号など)は、各サービスの公式の案内で確認してください。パスワードの生成も強さの計算も、ブラウザの中だけで行われ、入力や結果は送信されません。</p><p>最終更新: 2026-12-12</p></footer></body></html>
