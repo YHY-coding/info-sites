@@ -462,3 +462,9 @@
 ## 2026-12-12 (週次の新サイト)
 - 追加: password-gen(パスワード生成ツールと安全なパスワードの考え方)、10ページ(index, generate, entropy, table, basics, mistakes, manager, mfa, terms, faq)
 - 確認: Python基準実装とブラウザ側JSをnodeで300ケース照合し全件一致(生成文字列・ビット数・推定時間)。build.py エラーなし(646ページ生成)、docs内の内部リンク切れ0
+
+## 2026-12-13
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-opensearch-service(OpenSearch Service)、aws-ses(Amazon SES)、aws-cloudshell(CloudShell)。A81〜A83はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(650ページ生成)、docs内の内部リンク切れ0(search.html除く)

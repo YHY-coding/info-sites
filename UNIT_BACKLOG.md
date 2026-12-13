@@ -216,3 +216,6 @@
 | A78 | Snowファミリー(オフラインでの大量データ移行) | 完了(2026-12-12) |
 | A79 | DataSyncとTransfer Family | 完了(2026-12-12) |
 | A80 | AWS Certificate Manager(ACM) | 完了(2026-12-12) |
+| A81 | Amazon OpenSearch Service | 完了(2026-12-13) |
+| A82 | Amazon SES(メール送信サービス) | 完了(2026-12-13) |
+| A83 | AWS CloudShell | 完了(2026-12-13) |
