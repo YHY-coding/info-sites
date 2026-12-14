@@ -468,3 +468,9 @@
 - AWS: aws-opensearch-service(OpenSearch Service)、aws-ses(Amazon SES)、aws-cloudshell(CloudShell)。A81〜A83はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(650ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-14
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-tags-resource-groups(タグとResource Groups)、aws-batch(AWS Batch)、aws-service-catalog(Service Catalog)。A84〜A86はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(653ページ生成)、docs内の内部リンク切れ0(search.html除く)

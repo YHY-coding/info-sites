@@ -219,3 +219,6 @@
 | A81 | Amazon OpenSearch Service | 完了(2026-12-13) |
 | A82 | Amazon SES(メール送信サービス) | 完了(2026-12-13) |
 | A83 | AWS CloudShell | 完了(2026-12-13) |
+| A84 | タグとResource Groups | 完了(2026-12-14) |
+| A85 | AWS Batch | 完了(2026-12-14) |
+| A86 | AWS Service Catalog | 完了(2026-12-14) |
