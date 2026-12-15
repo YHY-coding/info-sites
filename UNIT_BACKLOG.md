@@ -222,3 +222,6 @@
 | A84 | タグとResource Groups | 完了(2026-12-14) |
 | A85 | AWS Batch | 完了(2026-12-14) |
 | A86 | AWS Service Catalog | 完了(2026-12-14) |
+| A87 | 災害対策(DR)の4つの戦略 | 完了(2026-12-15) |
+| A88 | AWS Artifact | 完了(2026-12-15) |
+| A89 | AWS License Manager | 完了(2026-12-15) |
