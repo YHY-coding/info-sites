@@ -480,3 +480,9 @@
 - AWS: aws-dr-strategies(災害対策の4つの戦略)、aws-artifact(AWS Artifact)、aws-license-manager(License Manager)。A87〜A89はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(656ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-16
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-specialty-databases(用途特化型データベース)、aws-compute-optimizer(Compute Optimizer)、aws-ram(Resource Access Manager)。A90〜A92はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(660ページ生成)、docs内の内部リンク切れ0(search.html除く)
