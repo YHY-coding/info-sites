@@ -228,3 +228,6 @@
 | A90 | 用途特化型データベース(Neptune・DocumentDB・Timestream) | 完了(2026-12-16) |
 | A91 | AWS Compute Optimizer | 完了(2026-12-16) |
 | A92 | AWS Resource Access Manager(RAM) | 完了(2026-12-16) |
+| A93 | Amazon Detective | 完了(2026-12-17) |
+| A94 | AWS Audit Manager | 完了(2026-12-17) |
+| A95 | VPCフローログ | 完了(2026-12-17) |

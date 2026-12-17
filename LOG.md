@@ -486,3 +486,9 @@
 - AWS: aws-specialty-databases(用途特化型データベース)、aws-compute-optimizer(Compute Optimizer)、aws-ram(Resource Access Manager)。A90〜A92はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(660ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-17
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-detective(Amazon Detective)、aws-audit-manager(AWS Audit Manager)、aws-vpc-flow-logs(VPCフローログ)。A93〜A95はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(663ページ生成)、docs内の内部リンク切れ0(search.html除く)
