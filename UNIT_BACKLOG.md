@@ -231,3 +231,6 @@
 | A93 | Amazon Detective | 完了(2026-12-17) |
 | A94 | AWS Audit Manager | 完了(2026-12-17) |
 | A95 | VPCフローログ | 完了(2026-12-17) |
+| A96 | AWS Application Migration Service | 完了(2026-12-18) |
+| A97 | AWS Elastic Disaster Recovery | 完了(2026-12-18) |
+| A98 | AWS Configのルールと適合状況 | 完了(2026-12-18) |
