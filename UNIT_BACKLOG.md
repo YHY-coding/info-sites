@@ -234,3 +234,6 @@
 | A96 | AWS Application Migration Service | 完了(2026-12-18) |
 | A97 | AWS Elastic Disaster Recovery | 完了(2026-12-18) |
 | A98 | AWS Configのルールと適合状況 | 完了(2026-12-18) |
+| A99 | AWS App Runner | 完了(2026-12-19) |
+| A100 | Amazon MQ | 完了(2026-12-19) |
+| A101 | AWS Network Firewall | 完了(2026-12-19) |

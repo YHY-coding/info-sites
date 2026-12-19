@@ -498,3 +498,9 @@
 - AWS: aws-application-migration-service(Application Migration Service)、aws-elastic-disaster-recovery(Elastic Disaster Recovery)、aws-config-rules(Configのルールと適合状況)。A96〜A98はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(666ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-19
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-app-runner(App Runner)、aws-amazon-mq(Amazon MQ)、aws-network-firewall(Network Firewall)。A99〜A101はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(670ページ生成)、docs内の内部リンク切れ0(search.html除く)
