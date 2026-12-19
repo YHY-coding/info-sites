@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JSONのデータの型一覧</title><meta name="description" content="文字列・数値・真偽値・null・配列・オブジェクトの6種類のデータの型と、書き方の例をまとめました。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/json-tools/types.html"><meta property="og:title" content="JSONのデータの型一覧"><meta property="og:description" content="文字列・数値・真偽値・null・配列・オブジェクトの6種類のデータの型と、書き方の例をまとめました。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/json-tools/types.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">JSON整形・検証ツールとJSON入門</a><nav><a href="format.html">整形・圧縮</a><a href="validate.html">検証・構造</a><a href="basics.html">JSON入門</a><a href="types.html">データの型</a><a href="errors.html">よくあるエラー</a><a href="vs-js.html">JavaScriptとの違い</a><a href="usage.html">使われ方</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>JSONのデータの型</h1><p>JSONの値は、次の6種類です。</p><table><tr><th>型</th><th>例</th><th>説明</th></tr><tr><th>文字列</th><td><code>"こんにちは"</code></td><td>ダブルクォートで囲む</td></tr><tr><th>数値</th><td><code>12</code> <code>-3.5</code> <code>1e3</code></td><td>引用符なし。整数も小数も同じ「数値」</td></tr><tr><th>真偽値</th><td><code>true</code> <code>false</code></td><td>小文字で書く</td></tr><tr><th>null</th><td><code>null</code></td><td>「値がない」ことを表す</td></tr><tr><th>配列</th><td><code>[1, 2, 3]</code></td><td>値を順番に並べる</td></tr><tr><th>オブジェクト</th><td><code>{"a": 1}</code></td><td>キーと値の組の集まり</td></tr></table><h2>書けないもの</h2><ul><li>日付専用の型はありません。文字列や数値で表し、取り決めに従って読み書きします。</li><li>NaNや無限大など、数ではない値は書けません。</li><li>未定義(undefined)や、関数も書けません。</li></ul><h2>入れ子</h2><p>配列やオブジェクトの中に、さらに配列やオブジェクトを入れられます。入れ子の深さは<a href='validate.html'>検証ツール</a>で数えられます。</p><h2>数値の注意</h2><p>非常に大きな整数や、桁数の多い小数は、読み込む側の言語によって丸められることがあります。正確さが必要なときは、文字列として扱う取り決めを検討します。</p></main>
+<footer><p>本サイトの結果は概算・目安です。入力が正しいJSONかどうかの判定や整形の結果は、利用するシステムや言語の実装と細部で異なることがあります。実際の仕様や運用ルールは、公式の仕様書や各サービスの案内で確認してください。整形も検証も、ブラウザの中だけで行われ、入力した内容は送信されません。</p><p>最終更新: 2026-12-19</p></footer></body></html>

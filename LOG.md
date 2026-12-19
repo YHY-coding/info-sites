@@ -504,3 +504,8 @@
 - AWS: aws-app-runner(App Runner)、aws-amazon-mq(Amazon MQ)、aws-network-firewall(Network Firewall)。A99〜A101はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(670ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-19(週次新サイト)
+- 追加slug: json-tools(JSON整形・検証ツールとJSON入門)
+- ページ数: 10ページ(整形・圧縮、検証・構造、入門、型、エラー、JSとの違い、使われ方、用語、FAQ、トップ)
+- 確認: build.py エラーなし(680ページ生成)、Python基準実装とブラウザJSの結果が node で81ケース一致、docs内の内部リンク切れ0

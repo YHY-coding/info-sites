@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JSONとJavaScriptのオブジェクトの違い</title><meta name="description" content="JSONはJavaScriptのオブジェクトの書き方に似ていますが、別の規則です。違いを表にまとめました。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/json-tools/vs-js.html"><meta property="og:title" content="JSONとJavaScriptのオブジェクトの違い"><meta property="og:description" content="JSONはJavaScriptのオブジェクトの書き方に似ていますが、別の規則です。違いを表にまとめました。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/json-tools/vs-js.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">JSON整形・検証ツールとJSON入門</a><nav><a href="format.html">整形・圧縮</a><a href="validate.html">検証・構造</a><a href="basics.html">JSON入門</a><a href="types.html">データの型</a><a href="errors.html">よくあるエラー</a><a href="vs-js.html">JavaScriptとの違い</a><a href="usage.html">使われ方</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>JavaScriptのオブジェクトとの違い</h1><p>JSONは、JavaScriptのオブジェクトの書き方をもとにしていますが、別物です。JSONは「文字で表したデータ」で、より厳しい規則があります。</p><table><tr><th>項目</th><th>JSON</th><th>JavaScriptのオブジェクト</th></tr><tr><th>キーの引用符</th><td>必須(ダブルクォート)</td><td>省略できる場合がある</td></tr><tr><th>文字列の引用符</th><td>ダブルクォートのみ</td><td>シングルやバッククォートも使える</td></tr><tr><th>末尾のカンマ</th><td>不可</td><td>書ける場合がある</td></tr><tr><th>コメント</th><td>不可</td><td>書ける</td></tr><tr><th>関数・undefined</th><td>不可</td><td>値にできる</td></tr></table><h2>変換の考え方</h2><p>JavaScriptでは、JSONの文字列からデータを作る操作(パース)と、データからJSONの文字列を作る操作(文字列化)が用意されています。ほかの言語にも、同じ役目の機能が備わっていることが一般的です。</p><p class='note'>具体的な関数名や挙動は、使う言語の公式の資料で確認してください。</p></main>
+<footer><p>本サイトの結果は概算・目安です。入力が正しいJSONかどうかの判定や整形の結果は、利用するシステムや言語の実装と細部で異なることがあります。実際の仕様や運用ルールは、公式の仕様書や各サービスの案内で確認してください。整形も検証も、ブラウザの中だけで行われ、入力した内容は送信されません。</p><p>最終更新: 2026-12-19</p></footer></body></html>

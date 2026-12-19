@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JSONのよくあるエラーと直し方</title><meta name="description" content="末尾のカンマ、クォートの間違い、かっこの対応など、JSONが読み込めない代表的な原因と直し方を一覧にしました。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/json-tools/errors.html"><meta property="og:title" content="JSONのよくあるエラーと直し方"><meta property="og:description" content="末尾のカンマ、クォートの間違い、かっこの対応など、JSONが読み込めない代表的な原因と直し方を一覧にしました。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/json-tools/errors.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">JSON整形・検証ツールとJSON入門</a><nav><a href="format.html">整形・圧縮</a><a href="validate.html">検証・構造</a><a href="basics.html">JSON入門</a><a href="types.html">データの型</a><a href="errors.html">よくあるエラー</a><a href="vs-js.html">JavaScriptとの違い</a><a href="usage.html">使われ方</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>よくあるエラーと直し方</h1><p>JSONが読み込めないときの、代表的な原因です。エラーの文言は環境によって違いますが、原因はほとんどが次のどれかです。</p><table><tr><th>原因</th><th>悪い例</th><th>直し方</th></tr><tr><th>最後の要素のあとにカンマがある</th><td><code>[1, 2, ]</code></td><td>最後のカンマを消す</td></tr><tr><th>キーにダブルクォートが付いていない</th><td><code>{name: 1}</code></td><td><code>{"name": 1}</code> のように囲む</td></tr><tr><th>シングルクォートで囲んでいる</th><td><code>{'a': 'b'}</code></td><td>ダブルクォートに直す</td></tr><tr><th>コメントを書いている</th><td><code>// メモ</code></td><td>コメントは取り除く</td></tr><tr><th>かっこの閉じ忘れ・数が合わない</th><td><code>{"a": [1, 2}</code></td><td>開きと閉じの対応を確認する</td></tr><tr><th>文字列の中の改行・引用符</th><td><code>"a"b"</code></td><td>引用符は <code>\"</code>、改行は <code>\n</code> と書く</td></tr><tr><th>値の区切りのカンマ忘れ</th><td><code>{"a": 1 "b": 2}</code></td><td>組と組の間にカンマを入れる</td></tr><tr><th>数値の先頭にゼロ・プラス</th><td><code>007</code> <code>+5</code></td><td><code>7</code> <code>5</code> のように書く</td></tr><tr><th>TrueやNULLなど大文字</th><td><code>True</code> <code>NULL</code></td><td><code>true</code> <code>null</code> と小文字にする</td></tr></table><h2>探し方のコツ</h2><ul><li>エラーが示す位置の、少し手前に原因があることも多いです。</li><li>長いデータは、半分ずつ分けて<a href='validate.html'>検証</a>すると、場所を絞れます。</li><li>コピーしたときに、全角の記号や引用符(” など)が混ざっていないか確認します。</li></ul><p class='note'>エラー文言や位置の表示は、使う環境によって異なります。</p></main>
+<footer><p>本サイトの結果は概算・目安です。入力が正しいJSONかどうかの判定や整形の結果は、利用するシステムや言語の実装と細部で異なることがあります。実際の仕様や運用ルールは、公式の仕様書や各サービスの案内で確認してください。整形も検証も、ブラウザの中だけで行われ、入力した内容は送信されません。</p><p>最終更新: 2026-12-19</p></footer></body></html>

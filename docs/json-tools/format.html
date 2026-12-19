@@ -1,0 +1,45 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JSON整形・圧縮ツール|ブラウザ内で処理</title><meta name="description" content="JSONのインデントをそろえて読みやすくしたり、空白を取って圧縮したりします。キーの並べ替えもできます。入力は送信されません。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/json-tools/format.html"><meta property="og:title" content="JSON整形・圧縮ツール|ブラウザ内で処理"><meta property="og:description" content="JSONのインデントをそろえて読みやすくしたり、空白を取って圧縮したりします。キーの並べ替えもできます。入力は送信されません。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/json-tools/format.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">JSON整形・検証ツールとJSON入門</a><nav><a href="format.html">整形・圧縮</a><a href="validate.html">検証・構造</a><a href="basics.html">JSON入門</a><a href="types.html">データの型</a><a href="errors.html">よくあるエラー</a><a href="vs-js.html">JavaScriptとの違い</a><a href="usage.html">使われ方</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>JSON整形・圧縮</h1><p>JSONを貼り付けて、ボタンを押してください。入力した内容は、この画面の中だけで処理されます。</p><style>textarea{width:100%;min-height:9rem;font-family:ui-monospace,Menlo,Consolas,monospace}pre{white-space:pre-wrap;word-break:break-all;overflow:auto}</style><div class='card'><textarea id='in' aria-label='JSON'>{&quot;name&quot;:&quot;sample&quot;,&quot;tags&quot;:[&quot;a&quot;,&quot;b&quot;],&quot;size&quot;:{&quot;w&quot;:3,&quot;h&quot;:4.5},&quot;ok&quot;:true,&quot;memo&quot;:null}</textarea><br><label>インデント <select id='ind'><option value='2'>空白2つ</option><option value='4'>空白4つ</option><option value='-1'>タブ</option></select></label> <label><input id='sk' type='checkbox'> キーを名前順に並べ替える</label><br><br><button id='btn'>整形する</button> <button id='btn2'>圧縮する</button></div><div id='out' class='card'></div><p class='note'>数字だけで書かれたキー(例: "10")を含むと、ブラウザの仕様上、並びが変わることがあります。数値の細かい桁(非常に大きい数や小数の桁)の扱いも、環境によって異なります。重要なデータは元のファイルと見比べてください。</p><script>
+function sortDeep(v){if(Array.isArray(v))return v.map(sortDeep);if(v&&typeof v==='object'){var o={},ks=Object.keys(v).sort();for(var i=0;i<ks.length;i++)o[ks[i]]=sortDeep(v[ks[i]]);return o}return v}
+function formatJson(text,indent,sortKeys){var v=JSON.parse(text);if(sortKeys)v=sortDeep(v);if(indent===0)return JSON.stringify(v);return JSON.stringify(v,null,indent===-1?'\t':indent)}
+function stats(v){var s={depth:0,objects:0,arrays:0,strings:0,numbers:0,booleans:0,nulls:0,keys:0};
+function walk(x,d){if(d>s.depth)s.depth=d;
+if(Array.isArray(x)){s.arrays++;if(d+1>s.depth)s.depth=d+1;for(var i=0;i<x.length;i++)walk(x[i],d+1)}
+else if(x===null){s.nulls++}
+else if(typeof x==='object'){s.objects++;var ks=Object.keys(x);s.keys+=ks.length;if(d+1>s.depth)s.depth=d+1;for(var j=0;j<ks.length;j++)walk(x[ks[j]],d+1)}
+else if(typeof x==='string'){s.strings++}
+else if(typeof x==='boolean'){s.booleans++}
+else{s.numbers++}}
+walk(v,0);return s}
+function statsText(text){return stats(JSON.parse(text))}
+function $(id){return document.getElementById(id)}
+function escHtml(t){return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+if(typeof module!=='undefined')module.exports={formatJson:formatJson,statsText:statsText};
+
+if(typeof document!=='undefined'){
+function run(mode){var t=$('in').value;
+if(t.trim()===''){$('out').textContent='JSONを入力してください';return}
+var ind=mode==='min'?0:parseInt($('ind').value,10);
+try{var r=formatJson(t,ind,$('sk').checked);$('out').innerHTML='<pre>'+escHtml(r)+'</pre><p class="note">文字数: '+r.length+'(入力は'+t.length+'文字)</p>'}
+catch(e){$('out').innerHTML='<p class="note">JSONとして読み取れませんでした: '+escHtml(e.message)+'<br>よくある原因は<a href="errors.html">よくあるエラー</a>を見てください。</p>'}}
+$('btn').onclick=function(){run('fmt')};$('btn2').onclick=function(){run('min')};}
+</script></main>
+<footer><p>本サイトの結果は概算・目安です。入力が正しいJSONかどうかの判定や整形の結果は、利用するシステムや言語の実装と細部で異なることがあります。実際の仕様や運用ルールは、公式の仕様書や各サービスの案内で確認してください。整形も検証も、ブラウザの中だけで行われ、入力した内容は送信されません。</p><p>最終更新: 2026-12-19</p></footer></body></html>
