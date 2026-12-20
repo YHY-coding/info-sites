@@ -237,3 +237,6 @@
 | A99 | AWS App Runner | 完了(2026-12-19) |
 | A100 | Amazon MQ | 完了(2026-12-19) |
 | A101 | AWS Network Firewall | 完了(2026-12-19) |
+| A102 | AWS AppSync | 完了(2026-12-20) |
+| A103 | Amazon Textract | 完了(2026-12-20) |
+| A104 | Amazon Lex | 完了(2026-12-20) |
