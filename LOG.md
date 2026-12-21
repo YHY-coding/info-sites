@@ -515,3 +515,9 @@
 - AWS: aws-appsync(AppSync)、aws-textract(Textract)、aws-lex(Lex)。A102〜A104はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(683ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-21
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-kendra(Kendra)、aws-personalize(Personalize)、aws-lake-formation(Lake Formation)。A105〜A107はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(686ページ生成)、docs内の内部リンク切れ0(search.html除く)

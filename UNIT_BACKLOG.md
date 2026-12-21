@@ -240,3 +240,6 @@
 | A102 | AWS AppSync | 完了(2026-12-20) |
 | A103 | Amazon Textract | 完了(2026-12-20) |
 | A104 | Amazon Lex | 完了(2026-12-20) |
+| A105 | Amazon Kendra | 完了(2026-12-21) |
+| A106 | Amazon Personalize | 完了(2026-12-21) |
+| A107 | AWS Lake Formation | 完了(2026-12-21) |
