@@ -243,3 +243,6 @@
 | A105 | Amazon Kendra | 完了(2026-12-21) |
 | A106 | Amazon Personalize | 完了(2026-12-21) |
 | A107 | AWS Lake Formation | 完了(2026-12-21) |
+| A108 | AWS Fault Injection Service | 完了(2026-12-22) |
+| A109 | AWS Elemental MediaConvert | 完了(2026-12-22) |
+| A110 | Managed GrafanaとManaged Service for Prometheus | 完了(2026-12-22) |

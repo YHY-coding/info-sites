@@ -521,3 +521,9 @@
 - AWS: aws-kendra(Kendra)、aws-personalize(Personalize)、aws-lake-formation(Lake Formation)。A105〜A107はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(686ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-22
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-fault-injection-service(Fault Injection Service)、aws-elemental-mediaconvert(MediaConvert)、aws-managed-grafana-prometheus(Managed Grafana/Prometheus)。A108〜A110はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(689ページ生成)、docs内の内部リンク切れ0(search.html除く)

@@ -1,0 +1,58 @@
+"""AWS 追加単元(2026-12-22)。独自の言い回しで作成。"""
+
+META = dict(append_to="aws")
+DOMAINS = {}
+
+UNITS = [
+    ("aws-fault-injection-service", "AWS Fault Injection Service", 3,
+     "あえて障害を起こす実験を安全に行い、システムが障害に耐えられるかを確かめる、カオスエンジニアリング向けのサービス。",
+     "本番の前に行う避難訓練のように、わざと「停電」を起こして、みんなが慌てず動けるかを確かめる。",
+     ["Fault Injection Service(FIS): 障害を意図的に起こす実験を、計画して実行できるサービス",
+      "インスタンスの停止やネットワークの遅延など、現実に起こりうる障害を再現して、システムの反応を観察する",
+      "実験には、止める条件(停止条件)を設定でき、影響が広がりすぎないよう歯止めをかけられる",
+      "障害を起こしたときの弱点を、本番の障害が起きる前に見つけて、設計や運用を改善するのが目的",
+      "実験に対応するサービスや操作の種類は、公式で確認する"],
+     ["「わざと障害を起こして耐性を確かめる」=Fault Injection Service",
+      "「障害が起きてからの復旧」=Elastic Disaster Recoveryなど、と区別する"],
+     [("aws-availability-design", "可用性と耐障害性の設計の考え方"), ("aws-well-architected-six-pillars", "Well-Architectedの6本柱"), ("aws-dr-strategies", "災害対策(DR)の4つの戦略")],
+     [("障害を意図的に起こす実験で、システムの耐障害性を確かめるサービスは。", "AWS Fault Injection Service"),
+      ("FIS の実験で、影響が広がりすぎないように設定しておくものは。", "停止条件")]),
+    ("aws-elemental-mediaconvert", "AWS Elemental MediaConvert", 3,
+     "動画ファイルを、スマホやテレビなど視聴する機器に合った形式へ変換する、ファイルベースの動画変換サービス。",
+     "一本の映画を、映画館用・テレビ用・スマホ用と、見る場所に合わせた版に仕立て直す、編集所に近い。",
+     ["MediaConvert: 保存された動画ファイルを、さまざまな形式・画質に変換するサービス(トランスコード)",
+      "S3などに置いた動画を入力にして、変換後のファイルを出力先へ書き出す、という流れが典型的",
+      "視聴環境ごとに画質や形式を使い分けて配信したいとき(オンデマンド配信の準備)に使われる",
+      "配信そのものにはCloudFrontなどのCDNを組み合わせることが多い",
+      "対応する形式や料金の仕組みは、公式で確認する"],
+     ["「保存済みの動画の形式変換」=MediaConvert",
+      "「世界中への配信を速くする」=CloudFront、と区別する"],
+     [("aws-cloudfront", "CloudFrontの仕組み"), ("aws-storage", "ストレージサービス"), ("aws-ai-services-overview", "AIサービスの概要")],
+     [("保存された動画ファイルを、視聴機器に合う形式へ変換するサービスは。", "AWS Elemental MediaConvert"),
+      ("変換した動画を、世界中の視聴者へ速く届けるのに組み合わせるサービスは。", "Amazon CloudFront")]),
+    ("aws-managed-grafana-prometheus", "Amazon Managed Grafana と Managed Service for Prometheus", 3,
+     "オープンソースの可視化ツールGrafanaと、監視データ収集のPrometheusを、運用の手間を抑えて使えるマネージドサービス。",
+     "計器盤(Grafana)と、メーターの値を集める係(Prometheus)を、保守まで含めて任せられるレンタルの運転室に近い。",
+     ["Managed Grafana: ダッシュボードで、監視データなどをグラフにして見せるGrafanaを、マネージドで提供するサービス",
+      "Managed Service for Prometheus: コンテナなどの監視データ(メトリクス)を集めて保存するPrometheusを、マネージドで提供するサービス",
+      "サーバーの構築・拡張・更新といった運用の手間を、AWSに任せやすくなる",
+      "ECSやEKSなどのコンテナ環境の監視でよく使われ、CloudWatchなど複数のデータ元をまとめて表示できる",
+      "対応するデータ元や料金は、公式で確認する"],
+     ["「Grafanaをマネージドで」=Managed Grafana、「Prometheusをマネージドで」=Managed Service for Prometheus",
+      "AWS標準の監視の基本=CloudWatch、と区別する"],
+     [("aws-cloudwatch-metrics-alarms", "CloudWatchのメトリックとアラーム"), ("aws-ecs-eks-fargate", "ECS・EKS・Fargateの比較"), ("aws-xray-tracing", "X-Rayとトレーシング")],
+     [("Grafanaのダッシュボードを、運用の手間を抑えて使えるAWSのサービスは。", "Amazon Managed Grafana"),
+      ("コンテナ環境のメトリクスを集めて保存するPrometheusを、マネージドで使えるサービスは。", "Amazon Managed Service for Prometheus")]),
+]
+
+QUIZ = [
+    ("本番の障害が起きる前に、障害を意図的に起こして、システムの耐障害性を確かめたい。向くサービスはどれか。",
+     ["AWS Fault Injection Service", "AWS Artifact", "AWS Cost Explorer", "Amazon SES"], 0,
+     "FISは、障害を起こす実験を安全に計画・実行するサービス。停止条件で影響の広がりを抑えられる。"),
+    ("S3に置いた動画ファイルを、視聴機器ごとの形式へ変換したい。向くサービスはどれか。",
+     ["AWS Elemental MediaConvert", "AWS Config", "Amazon Detective", "AWS Direct Connect"], 0,
+     "MediaConvertは、保存された動画ファイルを変換(トランスコード)するサービス。"),
+    ("Grafanaのダッシュボードを、サーバーの運用を抑えて使いたい。向くサービスはどれか。",
+     ["Amazon Managed Grafana", "AWS KMS", "AWS Snowball Edge", "Amazon Lex"], 0,
+     "Managed Grafanaは、Grafanaをマネージドで提供し、複数のデータ元をまとめて可視化できる。"),
+]
