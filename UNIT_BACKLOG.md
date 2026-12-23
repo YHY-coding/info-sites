@@ -246,3 +246,6 @@
 | A108 | AWS Fault Injection Service | 完了(2026-12-22) |
 | A109 | AWS Elemental MediaConvert | 完了(2026-12-22) |
 | A110 | Managed GrafanaとManaged Service for Prometheus | 完了(2026-12-22) |
+| A111 | Amazon AppFlow | 完了(2026-12-23) |
+| A112 | Amazon DevOps Guru | 完了(2026-12-23) |
+| A113 | AWS Data Exchange | 完了(2026-12-23) |

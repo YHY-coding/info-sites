@@ -527,3 +527,9 @@
 - AWS: aws-fault-injection-service(Fault Injection Service)、aws-elemental-mediaconvert(MediaConvert)、aws-managed-grafana-prometheus(Managed Grafana/Prometheus)。A108〜A110はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(689ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-23
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-appflow(AppFlow)、aws-devops-guru(DevOps Guru)、aws-data-exchange(Data Exchange)。A111〜A113はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(693ページ生成)、docs内の内部リンク切れ0(search.html除く)

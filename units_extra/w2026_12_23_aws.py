@@ -1,0 +1,58 @@
+"""AWS 追加単元(2026-12-23)。独自の言い回しで作成。"""
+
+META = dict(append_to="aws")
+DOMAINS = {}
+
+UNITS = [
+    ("aws-appflow", "Amazon AppFlow", 3,
+     "SaaSアプリとAWSのサービスの間で、データをコードなしで安全に受け渡しできる、データ連携のマネージドサービス。",
+     "別々の会社の倉庫(SaaS)とAWSの倉庫のあいだを、決まった時刻に荷物を運ぶ専用の定期便に近い。",
+     ["AppFlow: SaaSアプリケーションとAWSのサービスの間で、データを転送するフローを作るサービス",
+      "たとえば、顧客管理などのSaaSのデータをS3へ取り込み、分析に使う、といった連携が典型的",
+      "フローは、スケジュール・イベント・手動など、いくつかの起動方法を選べる",
+      "転送の途中で、項目の絞り込みや変換などの加工ができ、通信は暗号化される",
+      "コードを書かずに連携を作れる点が特徴。対応するSaaSの種類や料金は、公式で確認する"],
+     ["「SaaSとAWSの間のデータ連携」=AppFlow",
+      "「データベースの移行」=DMS、「ファイル転送」=DataSync・Transfer Family、と区別する"],
+     [("aws-s3-storage-classes", "S3のストレージクラス"), ("aws-athena-glue-emr", "Athena・Glue・EMRの使い分け"), ("aws-sqs-sns-eventbridge", "SQS・SNS・EventBridgeの使い分け")],
+     [("SaaSアプリとAWSのサービスの間で、コードなしにデータを転送できるサービスは。", "Amazon AppFlow"),
+      ("AppFlowのフローを起動する方法の例を一つ。", "スケジュール(イベント、手動も可)")]),
+    ("aws-devops-guru", "Amazon DevOps Guru", 3,
+     "機械学習を使って、アプリケーションの運用データから異常を見つけ、原因の手がかりと対処の提案をしてくれるサービス。",
+     "ふだんの体調を知っている主治医のように、いつもと違う兆しを見つけて、早めに声をかけてくれる運用の相棒に近い。",
+     ["DevOps Guru: 運用データを機械学習で分析し、異常な動きを見つけて知らせるサービス",
+      "メトリクスやログ、設定の変更などをもとに、問題の関連する情報をまとめて見せてくれる",
+      "しきい値を一つずつ自分で決めなくても、ふだんの状態と比べて異常を検出できる点が特徴",
+      "見つかった問題には、原因の手がかりや、対処の提案が示される",
+      "対象とするリソースの範囲や料金は、公式で確認する"],
+     ["「機械学習で運用上の異常を見つけ、対処を提案」=DevOps Guru",
+      "「アラーム・メトリクスの基本」=CloudWatch、「設定の変更履歴」=Config、と区別する"],
+     [("aws-cloudwatch-metrics-alarms", "CloudWatchのメトリックとアラーム"), ("aws-cloudtrail-cloudwatch-config", "CloudTrail・CloudWatch・Configの比較"), ("aws-xray-tracing", "X-Rayとトレーシング")],
+     [("運用データを機械学習で分析し、異常と対処の提案を示すサービスは。", "Amazon DevOps Guru"),
+      ("DevOps Guruは、異常を何と比べて見つけるか。", "ふだんの状態(通常の動き)")]),
+    ("aws-data-exchange", "AWS Data Exchange", 3,
+     "第三者が提供するデータセットを、AWS上で探して購読し、自分の環境へ取り込める、データ取引の仕組み。",
+     "データの図書館兼書店のようなもの。必要な資料を探し、契約して、自分の書棚(S3)に届けてもらえる。",
+     ["Data Exchange: データの提供者と利用者を結ぶ、AWS上のデータ取引サービス",
+      "利用者は、必要なデータセットを探して購読すると、更新されたデータが自分のS3などへ届く",
+      "提供者は、自社のデータを商品として公開し、購読者へ届けることができる",
+      "取り込んだデータは、AthenaやSageMakerなどで分析や機械学習に使える",
+      "データの利用条件や料金は提供者ごとに異なるので、公式や商品ページで確認する"],
+     ["「第三者のデータを購読して取り込む」=Data Exchange",
+      "「ソフトウェアなどの販売・購入窓口」=AWS Marketplace、と区別する"],
+     [("aws-marketplace", "AWS Marketplaceとは"), ("aws-athena-glue-emr", "Athena・Glue・EMRの使い分け"), ("aws-sagemaker-overview", "SageMakerの概要")],
+     [("第三者が提供するデータセットを購読し、S3へ取り込めるサービスは。", "AWS Data Exchange"),
+      ("取り込んだデータの分析に使える、サーバーレスのクエリサービスは。", "Amazon Athena")]),
+]
+
+QUIZ = [
+    ("SaaSアプリのデータを、コードを書かずにS3へ定期的に取り込みたい。向くサービスはどれか。",
+     ["Amazon AppFlow", "AWS Shield", "AWS Snowball Edge", "Amazon Polly"], 0,
+     "AppFlowは、SaaSとAWSのサービスの間のデータ転送を、コードなしで設定できる。"),
+    ("運用データを機械学習で分析し、異常の検出と対処の提案を受けたい。向くサービスはどれか。",
+     ["Amazon DevOps Guru", "AWS Artifact", "Amazon SES", "AWS Direct Connect"], 0,
+     "DevOps Guruは、ふだんの動きと比べて異常を見つけ、原因の手がかりと提案を示す。"),
+    ("第三者が提供するデータセットを購読して、自分のS3へ取り込みたい。向くサービスはどれか。",
+     ["AWS Data Exchange", "AWS KMS", "AWS Batch", "Amazon Lex"], 0,
+     "Data Exchangeは、データの提供者と利用者を結び、購読したデータを利用者の環境へ届ける。"),
+]
