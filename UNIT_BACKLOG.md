@@ -249,3 +249,6 @@
 | A111 | Amazon AppFlow | 完了(2026-12-23) |
 | A112 | Amazon DevOps Guru | 完了(2026-12-23) |
 | A113 | AWS Data Exchange | 完了(2026-12-23) |
+| A114 | Amazon MSK(Managed Streaming for Apache Kafka) | 完了(2026-12-24) |
+| A115 | AWS Cloud Map | 完了(2026-12-24) |
+| A116 | Amazon MemoryDB | 完了(2026-12-24) |

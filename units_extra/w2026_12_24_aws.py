@@ -1,0 +1,58 @@
+"""AWS 追加単元(2026-12-24)。独自の言い回しで作成。"""
+
+META = dict(append_to="aws")
+DOMAINS = {}
+
+UNITS = [
+    ("aws-msk", "Amazon MSK(Managed Streaming for Apache Kafka)", 3,
+     "オープンソースのApache Kafkaを、AWSが運用面を管理した形で使えるサービス。ストリーミングデータの受け渡しに向く。",
+     "駅の運行管理を任せられる、大きな連絡ホームのようなもの。次々届く荷物(データ)を、行き先ごとのレーンに流してくれる。",
+     ["MSK: Apache Kafkaのクラスターを、AWSが構築・管理してくれるサービス",
+      "Kafkaは、大量のデータをリアルタイムに受け渡すための、オープンソースの仕組み",
+      "すでにKafkaを使っているアプリを、大きく書き換えずにAWSへ移しやすい点が特徴",
+      "AWS独自のストリーミングサービス(Kinesis)とは、仕組みの出どころが異なる",
+      "料金や対応するバージョンは、公式で確認する"],
+     ["「Apache Kafka互換のストリーミング基盤」=MSK",
+      "「AWS独自のストリーミング」=Kinesis、と区別する"],
+     [("aws-kinesis-family", "Kinesisの種類"), ("aws-sqs-sns-eventbridge", "SQS・SNS・EventBridgeの使い分け"), ("aws-athena-glue-emr", "Athena・Glue・EMRの使い分け")],
+     [("Apache Kafkaの運用をAWSに任せられるサービスは。", "Amazon MSK"),
+      ("AWS独自のストリーミングデータサービスは。", "Amazon Kinesis")]),
+    ("aws-cloud-map", "AWS Cloud Map", 3,
+     "アプリが使うリソースに名前をつけて登録し、名前から現在の接続先を探し出せるようにする、サービス検出の仕組み。",
+     "引っ越しの多い取引先の最新の住所を、名前で引ける、いつも更新される電話帳のようなもの。",
+     ["Cloud Map: クラウドのリソースに名前を付けて登録し、アプリが名前で探せるようにするサービス",
+      "リソースの場所(アドレス)が変わっても、名前で問い合わせれば、最新の接続先がわかる",
+      "ECSなどで、サービス同士が見つけ合う仕組み(サービス検出)に利用される",
+      "登録したリソースの状態を確認し、使えるものだけを返す使い方もできる",
+      "対応する連携先や料金は、公式で確認する"],
+     ["「リソースに名前をつけて、サービスを検出」=Cloud Map",
+      "「ドメイン名とIPアドレスの対応づけ」=Route 53、と区別する"],
+     [("aws-ecs-eks-fargate", "ECS・EKS・Fargateの比較"), ("aws-route53-routing", "Route 53のルーティングポリシー"), ("aws-elb-types", "Elastic Load Balancingの種類")],
+     [("リソースに名前を付けて登録し、アプリが名前で探せるようにするサービスは。", "AWS Cloud Map"),
+      ("Cloud Mapを使うと、接続先のアドレスが変わっても何で探せるか。", "登録した名前")]),
+    ("aws-memorydb", "Amazon MemoryDB", 3,
+     "Redis互換のインメモリ型データベース。高速な読み書きと、データの耐久性を、あわせて求める場面に向く。",
+     "作業机の上(メモリ)で書類を扱う速さのまま、控えを金庫にも自動で保管してくれる事務員のようなもの。",
+     ["MemoryDB: Redis互換のインメモリ型データベースで、主となるデータベースとして使える",
+      "データはメモリで処理するため、読み書きが非常に速い",
+      "複数のアベイラビリティーゾーンにまたがって、データの耐久性を保つ設計になっている",
+      "キャッシュ用途が中心のElastiCacheと、主データベースとして使えるMemoryDBは、役割が異なる",
+      "料金や機能の細部は、公式で確認する"],
+     ["「Redis互換で、耐久性のあるインメモリDB」=MemoryDB",
+      "「キャッシュとして、読み取りを速くする」=ElastiCache、と区別する"],
+     [("aws-elasticache-usage", "ElastiCacheの用途"), ("aws-dynamodb-basics", "DynamoDBの基本"), ("aws-rds-features", "RDSの機能")],
+     [("Redis互換で、耐久性を備えたインメモリ型のデータベースは。", "Amazon MemoryDB"),
+      ("キャッシュ用途が中心の、インメモリサービスは。", "Amazon ElastiCache")]),
+]
+
+QUIZ = [
+    ("すでにApache Kafkaを使っているアプリを、運用を任せてAWSへ移したい。向くサービスはどれか。",
+     ["Amazon MSK", "AWS Artifact", "Amazon Polly", "AWS Snowcone"], 0,
+     "MSKは、Apache Kafkaのクラスターの構築や管理をAWSが担う。"),
+    ("リソースに名前をつけて登録し、アプリが名前から接続先を探せるようにしたい。向くサービスはどれか。",
+     ["AWS Cloud Map", "AWS KMS", "Amazon Lex", "AWS Audit Manager"], 0,
+     "Cloud Mapは、リソースを名前で登録し、最新の接続先を探せるようにする。"),
+    ("Redis互換で、高速かつ耐久性のある主データベースとして使いたい。向くサービスはどれか。",
+     ["Amazon MemoryDB", "Amazon Rekognition", "AWS Batch", "Amazon SES"], 0,
+     "MemoryDBは、インメモリの速さと、複数AZにまたがる耐久性を両立するRedis互換のデータベース。"),
+]
