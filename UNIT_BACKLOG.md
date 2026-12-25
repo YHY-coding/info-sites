@@ -252,3 +252,6 @@
 | A114 | Amazon MSK(Managed Streaming for Apache Kafka) | 完了(2026-12-24) |
 | A115 | AWS Cloud Map | 完了(2026-12-24) |
 | A116 | Amazon MemoryDB | 完了(2026-12-24) |
+| A117 | Amazon Security Lake | 完了(2026-12-25) |
+| A118 | Amazon MWAA(Managed Workflows for Apache Airflow) | 完了(2026-12-25) |
+| A119 | AWS Client VPN | 完了(2026-12-25) |

@@ -1,0 +1,58 @@
+"""AWS 追加単元(2026-12-25)。独自の言い回しで作成。"""
+
+META = dict(append_to="aws")
+DOMAINS = {}
+
+UNITS = [
+    ("aws-security-lake", "Amazon Security Lake", 3,
+     "セキュリティに関するログやイベントを、複数の場所から集めて、ひとつのデータレイクにまとめるサービス。",
+     "あちこちの部署に散らばった防犯カメラの記録を、ひとつの保管庫に、同じ形式でそろえて集めるようなもの。",
+     ["Security Lake: セキュリティ関連のデータを、専用のデータレイクに自動で集めて管理するサービス",
+      "AWSのサービスや、そのほかの提供元からのログを、共通の形式にそろえて保存できる",
+      "集めたデータは、分析ツールや、セキュリティ製品から利用できる",
+      "調査や分析のしやすさを高めるのが目的で、攻撃そのものを防ぐサービスではない",
+      "対応するデータの種類や料金は、公式で確認する"],
+     ["「セキュリティデータを集約するデータレイク」=Security Lake",
+      "「脅威を検出する」=GuardDuty、「調査を助ける」=Detective、と区別する"],
+     [("aws-guardduty-inspector-macie", "GuardDutyとInspectorとMacieの比較"), ("aws-detective", "Amazon Detective"), ("aws-security-hub", "Security Hub")],
+     [("セキュリティデータを、共通の形式でひとつのデータレイクに集められるサービスは。", "Amazon Security Lake"),
+      ("Security Lakeの主な目的は、攻撃の防御と、データの集約のどちらか。", "データの集約(分析しやすくすること)")]),
+    ("aws-mwaa", "Amazon MWAA(Managed Workflows for Apache Airflow)", 3,
+     "オープンソースのApache Airflowを、AWSが管理した形で使える、ワークフロー実行のサービス。",
+     "毎日の作業手順書(誰が・何を・どの順で)を読み取って、時間どおりに段取りを進めてくれる、進行係のようなもの。",
+     ["MWAA: Apache Airflowの環境を、AWSが構築・管理してくれるサービス",
+      "処理の順序や依存関係を、コードで定義したワークフローとして書く",
+      "データの取り込みや加工など、複数の段階をつなげて、決まった時間に実行する用途に向く",
+      "AWS独自のワークフロー(Step Functions)とは、仕組みの出どころが異なる",
+      "料金や対応バージョンは、公式で確認する"],
+     ["「Apache Airflowのマネージドサービス」=MWAA",
+      "「AWSのサービスをつなぐ、AWS独自のワークフロー」=Step Functions、と区別する"],
+     [("aws-step-functions", "Step Functionsの用途"), ("aws-athena-glue-emr", "Athena・Glue・EMRの使い分け"), ("aws-batch", "AWS Batch")],
+     [("Apache Airflowの運用をAWSに任せられるサービスは。", "Amazon MWAA"),
+      ("AWS独自のワークフローサービスで、MWAAと区別されるものは。", "AWS Step Functions")]),
+    ("aws-client-vpn", "AWS Client VPN", 3,
+     "利用者の端末から、AWSやオンプレミスのネットワークへ、安全に接続するための、マネージドなVPNサービス。",
+     "出張先の社員が、会社の入口で身分を確認されたうえで、社内の通路だけを通れるようにする、専用の通用口のようなもの。",
+     ["Client VPN: 個々の利用者の端末から、AWS上のリソースへ安全につなぐVPNサービス",
+      "AWSが管理するため、VPNサーバーの運用を自分で行わなくてよい",
+      "利用者の認証の方法や、アクセスできる範囲を設定して、接続を制御できる",
+      "拠点どうしをつなぐ「サイト間VPN」とは、目的が異なる",
+      "対応する認証方式や料金は、公式で確認する"],
+     ["「利用者の端末からつなぐマネージドVPN」=Client VPN",
+      "「拠点とAWSをつなぐ」=サイト間VPNやDirect Connect、と区別する"],
+     [("aws-dx-vpn", "Direct ConnectとVPNの比較"), ("aws-vpc-subnet-route", "VPCのサブネットとルートテーブル"), ("aws-network-security", "ネットワークのセキュリティ")],
+     [("利用者の端末から、AWS上のリソースへ安全につなぐマネージドVPNは。", "AWS Client VPN"),
+      ("Client VPNと、拠点どうしをつなぐVPNで、異なる点は。", "目的(個々の端末の接続か、拠点間の接続か)")]),
+]
+
+QUIZ = [
+    ("セキュリティ関連のログを、共通の形式でひとつのデータレイクに集めたい。向くサービスはどれか。",
+     ["Amazon Security Lake", "Amazon Polly", "AWS Snowcone", "Amazon Lex"], 0,
+     "Security Lakeは、セキュリティデータを集約し、分析しやすい形で保管する。"),
+    ("Apache Airflowの運用を任せて、ワークフローを定期的に実行したい。向くサービスはどれか。",
+     ["Amazon MWAA", "AWS Artifact", "Amazon SES", "AWS Cloud Map"], 0,
+     "MWAAは、Apache Airflowの環境をAWSが管理するサービス。"),
+    ("リモートで働く利用者の端末から、AWS上のリソースへ安全に接続したい。向くサービスはどれか。",
+     ["AWS Client VPN", "AWS Data Exchange", "Amazon Textract", "AWS Batch"], 0,
+     "Client VPNは、個々の端末から接続するための、マネージドなVPNサービス。"),
+]
