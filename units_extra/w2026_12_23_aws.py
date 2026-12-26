@@ -40,7 +40,7 @@ UNITS = [
       "データの利用条件や料金は提供者ごとに異なるので、公式や商品ページで確認する"],
      ["「第三者のデータを購読して取り込む」=Data Exchange",
       "「ソフトウェアなどの販売・購入窓口」=AWS Marketplace、と区別する"],
-     [("aws-marketplace", "AWS Marketplaceとは"), ("aws-athena-glue-emr", "Athena・Glue・EMRの使い分け"), ("aws-sagemaker-overview", "SageMakerの概要")],
+     [("aws-marketplace-overview", "AWS Marketplaceとは"), ("aws-athena-glue-emr", "Athena・Glue・EMRの使い分け"), ("aws-sagemaker-overview", "SageMakerの概要")],
      [("第三者が提供するデータセットを購読し、S3へ取り込めるサービスは。", "AWS Data Exchange"),
       ("取り込んだデータの分析に使える、サーバーレスのクエリサービスは。", "Amazon Athena")]),
 ]

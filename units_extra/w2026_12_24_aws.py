@@ -27,7 +27,7 @@ UNITS = [
       "対応する連携先や料金は、公式で確認する"],
      ["「リソースに名前をつけて、サービスを検出」=Cloud Map",
       "「ドメイン名とIPアドレスの対応づけ」=Route 53、と区別する"],
-     [("aws-ecs-eks-fargate", "ECS・EKS・Fargateの比較"), ("aws-route53-routing", "Route 53のルーティングポリシー"), ("aws-elb-types", "Elastic Load Balancingの種類")],
+     [("aws-ecs-eks-fargate", "ECS・EKS・Fargateの比較"), ("aws-route53-policy", "Route 53のルーティングポリシー"), ("aws-elb-types", "Elastic Load Balancingの種類")],
      [("リソースに名前を付けて登録し、アプリが名前で探せるようにするサービスは。", "AWS Cloud Map"),
       ("Cloud Mapを使うと、接続先のアドレスが変わっても何で探せるか。", "登録した名前")]),
     ("aws-memorydb", "Amazon MemoryDB", 3,
