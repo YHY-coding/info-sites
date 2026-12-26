@@ -1,0 +1,58 @@
+"""AWS 追加単元(2026-12-26)。独自の言い回しで作成。"""
+
+META = dict(append_to="aws")
+DOMAINS = {}
+
+UNITS = [
+    ("aws-private-ca", "AWS Private CA(プライベート認証局)", 2,
+     "組織の内部だけで使う証明書を発行・管理するための、プライベートな認証局をAWS上で運用するサービス。",
+     "社内だけで通用する社員証を、自社の発行窓口で作って管理するようなもの。社外では通用しないが、社内の入退室には使える。",
+     ["Private CA: 社内システムや機器向けの、プライベート証明書を発行する認証局のサービス",
+      "公開のWebサイト向けではなく、組織内の通信やデバイス認証などが主な用途",
+      "AWS Certificate Managerと連携して、証明書の発行や管理を進められる",
+      "一般の利用者のブラウザから信頼される証明書とは、位置づけが異なる",
+      "料金は、公式で確認する"],
+     ["「組織内向けの証明書を発行する認証局」=Private CA",
+      "「AWSのサービスで使う公開証明書を管理する」=ACM、と区別する"],
+     [("aws-certificate-manager", "AWS Certificate Manager(ACM)"), ("aws-kms-cloudhsm", "KMSとCloudHSM"), ("aws-iam", "IAM")],
+     [("組織内だけで使う証明書を発行する認証局をAWSで運用するサービスは。", "AWS Private CA"),
+      ("Private CAの証明書が主に使われるのは、組織の内部か、一般公開のWebサイトか。", "組織の内部")]),
+    ("aws-keyspaces", "Amazon Keyspaces(Apache Cassandra互換)", 3,
+     "Apache Cassandra向けのアプリケーションを、サーバー管理なしで動かせる、マネージドなデータベースサービス。",
+     "大きな倉庫の棚の管理を、倉庫会社に丸ごと任せて、荷物の出し入れの手順だけを今までどおりにするようなもの。",
+     ["Keyspaces: Apache Cassandra互換の、マネージドなデータベースサービス",
+      "サーバーの構築や、パッチの適用などの運用を、AWSに任せられる",
+      "既存のCassandra向けのコードやツールを、活用しやすい",
+      "大量のデータを、広く分散して扱う用途に向く",
+      "対応する機能や、料金の仕組みは、公式で確認する"],
+     ["「Cassandra互換のマネージドDB」=Keyspaces",
+      "「AWS独自のキーバリュー型NoSQL」=DynamoDB、と区別する"],
+     [("aws-dynamodb-basics", "DynamoDBの基本(キーとスループット)"), ("aws-specialty-databases", "用途特化型データベース"), ("aws-database", "データベースの選び方")],
+     [("Apache Cassandra互換のマネージドデータベースは。", "Amazon Keyspaces"),
+      ("Keyspacesを使うと、AWSに任せられる作業の例は。", "サーバーの構築や運用(パッチ適用など)")]),
+    ("aws-vpc-lattice", "Amazon VPC Lattice", 3,
+     "複数のVPCやアカウントにまたがるアプリケーションどうしの通信を、まとめて管理するための、アプリケーション層のネットワークサービス。",
+     "いくつもの建物に散らばった部署どうしが連絡を取るとき、建物ごとの配線ではなく、共通の連絡窓口で取り次ぐようなもの。",
+     ["VPC Lattice: サービスどうしの接続、アクセス制御、監視を、共通の仕組みで扱うサービス",
+      "VPCやアカウントをまたいだ通信を、ネットワークの細かい設定に頼らず扱いやすくする",
+      "「どのサービスが、どのサービスを呼べるか」を、ポリシーで制御できる",
+      "VPCピアリングやTransit Gatewayは、ネットワークそのものをつなぐ仕組みで、位置づけが異なる",
+      "対応する範囲や料金は、公式で確認する"],
+     ["「サービスどうしの通信を、アプリケーション層でまとめて管理する」=VPC Lattice",
+      "「ネットワーク間をつなぐ」=ピアリングやTransit Gateway、と区別する"],
+     [("aws-peering-tgw", "VPCピアリングとTransit Gateway"), ("aws-vpc-endpoint", "VPCエンドポイントとPrivateLink"), ("aws-vpc-subnet-route", "VPCのサブネットとルートテーブル")],
+     [("複数のVPCにまたがるサービスどうしの通信を、アプリケーション層で管理するサービスは。", "Amazon VPC Lattice"),
+      ("VPC Latticeと、VPCピアリングで異なる点は。", "位置づけ(アプリケーション層の通信管理か、ネットワーク間の接続か)")]),
+]
+
+QUIZ = [
+    ("組織内向けの証明書を発行する、プライベートな認証局を運用したい。向くサービスはどれか。",
+     ["AWS Private CA", "Amazon Polly", "AWS Snowcone", "Amazon Lex"], 0,
+     "Private CAは、組織内で使うプライベート証明書を発行する認証局のサービス。"),
+    ("Apache Cassandra向けのアプリを、サーバー管理なしで動かしたい。向くサービスはどれか。",
+     ["Amazon Keyspaces", "AWS Artifact", "Amazon SES", "AWS Cloud Map"], 0,
+     "Keyspacesは、Cassandra互換のマネージドなデータベースサービス。"),
+    ("複数のVPCにまたがるサービスどうしの通信を、まとめて管理したい。向くサービスはどれか。",
+     ["Amazon VPC Lattice", "AWS Data Exchange", "Amazon Textract", "AWS Batch"], 0,
+     "VPC Latticeは、サービスどうしの接続やアクセス制御を、共通の仕組みで扱う。"),
+]

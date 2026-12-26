@@ -545,3 +545,9 @@
 - AWS: aws-security-lake(Security Lake)、aws-mwaa(MWAA)、aws-client-vpn(Client VPN)。A117〜A119はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(699ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-26
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-private-ca(Private CA)、aws-keyspaces(Keyspaces)、aws-vpc-lattice(VPC Lattice)。A120〜A122はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(703ページ生成)、docs内の内部リンク切れ0(search.html除く)

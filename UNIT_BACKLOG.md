@@ -255,3 +255,6 @@
 | A117 | Amazon Security Lake | 完了(2026-12-25) |
 | A118 | Amazon MWAA(Managed Workflows for Apache Airflow) | 完了(2026-12-25) |
 | A119 | AWS Client VPN | 完了(2026-12-25) |
+| A120 | AWS Private CA | 完了(2026-12-26) |
+| A121 | Amazon Keyspaces | 完了(2026-12-26) |
+| A122 | Amazon VPC Lattice | 完了(2026-12-26) |
