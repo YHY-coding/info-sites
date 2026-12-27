@@ -556,3 +556,9 @@
 - 追加slug: url-tools(URLエンコード・デコードとURLの仕組み)
 - ページ数: 10ページ(エンコード、デコード、URL分解、クエリ読み取り、URLの仕組み、予約文字、文字化け、用語、FAQ、トップ)
 - 確認: build.py エラーなし(713ページ生成)、Python基準実装とブラウザJSの結果が node で473ケース一致、docs内の内部リンク切れ0(既存AWS単元の関連リンク2件のslug誤りも修正)
+
+## 2026-12-27
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-sts(STS)、aws-cloudwatch-logs(CloudWatch Logs)、aws-verified-access(Verified Access)。A123〜A125はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(716ページ生成)、docs内の内部リンク切れ0(search.html除く)

@@ -258,3 +258,6 @@
 | A120 | AWS Private CA | 完了(2026-12-26) |
 | A121 | Amazon Keyspaces | 完了(2026-12-26) |
 | A122 | Amazon VPC Lattice | 完了(2026-12-26) |
+| A123 | AWS STS(一時的な認証情報) | 完了(2026-12-27) |
+| A124 | Amazon CloudWatch Logs | 完了(2026-12-27) |
+| A125 | AWS Verified Access | 完了(2026-12-27) |
