@@ -1,0 +1,58 @@
+"""AWS 追加単元(2026-12-28)。独自の言い回しで作成。"""
+
+META = dict(append_to="aws")
+DOMAINS = {}
+
+UNITS = [
+    ("aws-iam-access-analyzer", "IAM Access Analyzer", 2,
+     "リソースが、意図せず外部(他のアカウントや公開)に共有されていないかを、分析して見つけるサービス。",
+     "建物の鍵の貸し出し記録を調べて、「関係者以外にも合鍵が渡っていないか」を点検するようなもの。",
+     ["IAM Access Analyzer: 外部からアクセスできる状態になっているリソースを検出するサービス",
+      "S3バケットやIAMロールなど、対象になるリソースの種類は公式で確認する",
+      "「意図した共有」か「意図しない共有」かを、人が見て判断する材料になる",
+      "見つかった結果をもとに、ポリシーを見直して、アクセスの範囲を絞る",
+      "最小権限の原則を保つための、点検の道具として使える"],
+     ["「意図せず外部と共有されているリソースを見つける」=IAM Access Analyzer",
+      "「脅威の兆候を検知する」=GuardDuty、と区別する"],
+     [("aws-iam-policy-reading", "IAMポリシーの読み方"), ("aws-s3-access-control", "S3のアクセス制御"), ("aws-security-hub", "Security Hub")],
+     [("外部と意図せず共有されているリソースを見つけるサービスは。", "IAM Access Analyzer"),
+      ("Access Analyzerの結果をもとに行う対応は。", "ポリシーを見直して、アクセスの範囲を絞る")]),
+    ("aws-resilience-hub", "AWS Resilience Hub", 3,
+     "アプリケーションの回復力(障害からの立ち直りやすさ)を、目標に照らして評価し、改善案を示すサービス。",
+     "建物の避難経路を点検して、「想定した時間内に避難できるか」を確かめ、足りなければ改善点を挙げてもらうようなもの。",
+     ["Resilience Hub: アプリケーションの回復力を評価し、改善の提案を受けられるサービス",
+      "復旧にかけてよい時間や、失ってよいデータの範囲といった目標を決め、それに対して評価する",
+      "評価の結果、目標に届かない部分と、その改善案が示される",
+      "障害を意図的に起こして確かめる仕組み(Fault Injection Service)と、組み合わせて使える",
+      "対応するリソースや料金は、公式で確認する"],
+     ["「回復力を目標に照らして評価し、改善案を示す」=Resilience Hub",
+      "「障害を意図的に起こして検証する」=Fault Injection Service、と区別する"],
+     [("aws-fault-injection-service", "AWS Fault Injection Service"), ("aws-dr-strategies", "災害対策(DR)の4つの戦略"), ("aws-availability-design", "可用性と耐障害性の設計の考え方")],
+     [("アプリケーションの回復力を、目標に照らして評価するサービスは。", "AWS Resilience Hub"),
+      ("障害を意図的に起こして検証するサービスは、Resilience HubとFault Injection Serviceのどちらか。", "Fault Injection Service")]),
+    ("aws-amazon-q", "Amazon Q(生成AIアシスタント)", 3,
+     "生成AIを使って、業務の質問への回答や、開発の支援をしてくれるアシスタントのサービス群。",
+     "社内の資料を読み込んだうえで質問に答えてくれる、頼れる同僚のようなもの。",
+     ["Amazon Q: 生成AIを活用したアシスタント。業務向けと開発者向けなどの種類がある",
+      "業務向けは、社内の情報をもとに質問に答えたり、作業を手伝ったりする用途",
+      "開発者向けは、コードの提案や、開発作業の支援をする用途",
+      "回答の正確さは保証されないため、重要な内容は人が確認する",
+      "提供されている機能や料金は変わりやすいため、公式で確認する"],
+     ["「生成AIのアシスタント(業務・開発の支援)」=Amazon Q",
+      "「基盤モデルを選んで使う土台」=Bedrock、と区別する"],
+     [("aws-bedrock-genai", "Bedrockの概要と生成AI"), ("aws-sagemaker-overview", "SageMakerの概要"), ("aws-ai-services-overview", "AIサービスの概要")],
+     [("生成AIを使った、業務や開発のアシスタントのサービスは。", "Amazon Q"),
+      ("生成AIの回答を業務で使うときの注意は。", "正確さは保証されないため、重要な内容は人が確認する")]),
+]
+
+QUIZ = [
+    ("意図せず外部と共有されているリソースを見つけたい。向くサービスはどれか。",
+     ["IAM Access Analyzer", "Amazon Polly", "AWS Snowball", "Amazon Lex"], 0,
+     "IAM Access Analyzerは、外部からアクセスできる状態のリソースを検出するサービス。"),
+    ("アプリケーションの回復力を、目標に照らして評価し、改善案を得たい。向くサービスはどれか。",
+     ["AWS Resilience Hub", "AWS Artifact", "Amazon SES", "AWS Batch"], 0,
+     "Resilience Hubは、回復力を評価し、改善の提案を示すサービス。"),
+    ("生成AIを使った、業務や開発のアシスタントとして位置づけられるサービスはどれか。",
+     ["Amazon Q", "AWS Data Exchange", "AWS Cloud Map", "Amazon MQ"], 0,
+     "Amazon Qは、生成AIを活用した、業務や開発のアシスタント。"),
+]

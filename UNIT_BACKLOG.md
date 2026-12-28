@@ -261,3 +261,6 @@
 | A123 | AWS STS(一時的な認証情報) | 完了(2026-12-27) |
 | A124 | Amazon CloudWatch Logs | 完了(2026-12-27) |
 | A125 | AWS Verified Access | 完了(2026-12-27) |
+| A126 | IAM Access Analyzer | 完了(2026-12-28) |
+| A127 | AWS Resilience Hub | 完了(2026-12-28) |
+| A128 | Amazon Q(生成AIアシスタント) | 完了(2026-12-28) |
