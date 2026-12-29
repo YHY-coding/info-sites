@@ -568,3 +568,9 @@
 - AWS: aws-iam-access-analyzer(IAM Access Analyzer)、aws-resilience-hub(Resilience Hub)、aws-amazon-q(Amazon Q)。A126〜A128はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(719ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-29
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-managed-blockchain(Managed Blockchain)、aws-ground-station(Ground Station)、aws-braket(Braket)。A129〜A131はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(723ページ生成)、docs内の内部リンク切れ0(search.html除く)

@@ -264,3 +264,6 @@
 | A126 | IAM Access Analyzer | 完了(2026-12-28) |
 | A127 | AWS Resilience Hub | 完了(2026-12-28) |
 | A128 | Amazon Q(生成AIアシスタント) | 完了(2026-12-28) |
+| A129 | Amazon Managed Blockchain | 完了(2026-12-29) |
+| A130 | AWS Ground Station | 完了(2026-12-29) |
+| A131 | Amazon Braket | 完了(2026-12-29) |
