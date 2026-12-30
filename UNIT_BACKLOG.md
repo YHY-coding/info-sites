@@ -267,3 +267,6 @@
 | A129 | Amazon Managed Blockchain | 完了(2026-12-29) |
 | A130 | AWS Ground Station | 完了(2026-12-29) |
 | A131 | Amazon Braket | 完了(2026-12-29) |
+| A132 | Amazon Location Service | 完了(2026-12-30) |
+| A133 | AWS Clean Rooms | 完了(2026-12-30) |
+| A134 | Amazon GameLift | 完了(2026-12-30) |
