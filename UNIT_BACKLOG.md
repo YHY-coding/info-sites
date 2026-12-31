@@ -270,3 +270,6 @@
 | A132 | Amazon Location Service | 完了(2026-12-30) |
 | A133 | AWS Clean Rooms | 完了(2026-12-30) |
 | A134 | Amazon GameLift | 完了(2026-12-30) |
+| A135 | AWS Cost Anomaly Detection | 完了(2026-12-31) |
+| A136 | AWS IoT Greengrass | 完了(2026-12-31) |
+| A137 | EC2 Image Builder | 完了(2026-12-31) |

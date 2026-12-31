@@ -1,0 +1,58 @@
+"""AWS 追加単元(2026-12-31)。独自の言い回しで作成。"""
+
+META = dict(append_to="aws")
+DOMAINS = {}
+
+UNITS = [
+    ("aws-cost-anomaly-detection", "AWS Cost Anomaly Detection", 4,
+     "普段と違う支出の増え方を自動で見つけて、知らせてくれる機能。",
+     "いつもの電気代と比べて、急に跳ね上がった月だけ、検針員が教えてくれるようなもの。",
+     ["Cost Anomaly Detection: 過去の傾向と比べて、異常な支出の増加を検知する",
+      "検知した内容は、通知として受け取れる",
+      "予算の上限を決めて見張る Budgets と違い、「いつもと違う」動きに注目する",
+      "設定ミスや想定外の利用による、予想外の請求に早く気づく助けになる",
+      "検知の仕組みや設定項目の細部は、公式で確認する"],
+     ["「普段と違う支出の急増を検知して通知する」=Cost Anomaly Detection",
+      "「決めた予算額に対する超過を知らせる」=Budgets、と区別する"],
+     [("aws-cost-explorer-budgets", "Cost ExplorerとBudgets"), ("aws-cur-cost-usage-report", "Cost and Usage Report"), ("aws-pricing-models", "料金モデル")],
+     [("普段と違う支出の急増を検知して通知する機能は。", "Cost Anomaly Detection"),
+      ("Budgetsとの違いは。", "予算額ではなく、いつもと違う動きに注目する")]),
+    ("aws-iot-greengrass", "AWS IoT Greengrass", 3,
+     "IoTデバイスの手元で、処理や判断を動かすためのソフトウェア基盤。",
+     "本部にいちいち電話せず、現場の担当者がその場で判断し、あとで報告だけ上げる仕組みのようなもの。",
+     ["IoT Greengrass: デバイス側(エッジ)でアプリや処理を動かし、クラウドとも連携できる",
+      "通信が不安定でも、手元で処理を続けやすい",
+      "クラウドへ送るデータ量を、手元で絞り込む使い方がある",
+      "クラウド側のデバイス管理・接続は IoT Core が担当する",
+      "対応デバイスや機能の細部は、公式で確認する"],
+     ["「デバイスの手元(エッジ)で処理を動かす」=IoT Greengrass",
+      "「デバイスとクラウドをつなぎ、メッセージをやり取りする」=IoT Core、と区別する"],
+     [("aws-iot-core", "AWS IoT Coreとデバイス接続"), ("aws-outposts-local-zones-wavelength", "Outposts・Local Zones・Wavelength"), ("aws-cloud-value", "クラウドの価値")],
+     [("IoTデバイスの手元で処理を動かせる基盤は。", "AWS IoT Greengrass"),
+      ("エッジで処理する利点の一つは。", "通信が不安定でも処理を続けやすい")]),
+    ("aws-ec2-image-builder", "EC2 Image Builder", 3,
+     "サーバーの元になるイメージ(AMI)を、決まった手順で自動的に作る機能。",
+     "毎回手作業で料理を仕込むのをやめ、レシピ通りに作る調理ラインで、同じ味の弁当を量産するようなもの。",
+     ["EC2 Image Builder: AMIなどのイメージの作成・更新・テストを、パイプラインとして自動化する",
+      "手作業による作成に比べ、ばらつきや作業ミスを減らしやすい",
+      "OSの更新やソフトの導入手順を、定義として残せる",
+      "作ったイメージは、EC2の起動に使える",
+      "対応する形式や料金の細部は、公式で確認する"],
+     ["「AMIの作成を自動化し、最新に保つ」=EC2 Image Builder",
+      "「運用中のサーバーに更新を適用する」=Systems Manager、と区別する"],
+     [("aws-ami-snapshot", "AMIとスナップショット"), ("aws-systems-manager", "Systems Managerの機能"), ("aws-cloudformation-cdk", "CloudFormationとCDK")],
+     [("AMIの作成を、決まった手順で自動化できる機能は。", "EC2 Image Builder"),
+      ("自動化する利点の一つは。", "手作業によるばらつきやミスを減らせる")]),
+]
+
+QUIZ = [
+    ("普段と違う支出の急な増え方を検知して、通知してほしい。向く機能はどれか。",
+     ["AWS Cost Anomaly Detection", "AWS Artifact", "Amazon Polly", "AWS Snowball"], 0,
+     "Cost Anomaly Detectionは、過去の傾向と異なる支出の増加を検知して知らせる。"),
+    ("IoTデバイスの手元(エッジ)で処理を動かしたい。向くサービスはどれか。",
+     ["AWS IoT Greengrass", "Amazon Redshift", "AWS Shield", "Amazon Lex"], 0,
+     "IoT Greengrassは、デバイス側でアプリや処理を動かし、クラウドとも連携できる。"),
+    ("サーバーのイメージ(AMI)を、決まった手順で自動的に作りたい。向くサービスはどれか。",
+     ["EC2 Image Builder", "Amazon Textract", "AWS Ground Station", "Amazon SES"], 0,
+     "EC2 Image Builderは、イメージの作成・更新・テストをパイプラインとして自動化する。"),
+]

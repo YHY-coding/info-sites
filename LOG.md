@@ -580,3 +580,9 @@
 - AWS: aws-location-service(Location Service)、aws-clean-rooms(Clean Rooms)、aws-gamelift(GameLift)。A132〜A134はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(726ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2026-12-31
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-cost-anomaly-detection(Cost Anomaly Detection)、aws-iot-greengrass(IoT Greengrass)、aws-ec2-image-builder(EC2 Image Builder)。A135〜A137はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(729ページ生成)、docs内の内部リンク切れ0(search.html除く)
