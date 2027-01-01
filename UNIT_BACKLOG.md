@@ -273,3 +273,6 @@
 | A135 | AWS Cost Anomaly Detection | 完了(2026-12-31) |
 | A136 | AWS IoT Greengrass | 完了(2026-12-31) |
 | A137 | EC2 Image Builder | 完了(2026-12-31) |
+| A138 | AWS Wickr | 完了(2027-01-01) |
+| A139 | S3 Object Lock | 完了(2027-01-01) |
+| A140 | CloudFrontのエッジ処理(Lambda@EdgeとCloudFront Functions) | 完了(2027-01-01) |

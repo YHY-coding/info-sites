@@ -586,3 +586,9 @@
 - AWS: aws-cost-anomaly-detection(Cost Anomaly Detection)、aws-iot-greengrass(IoT Greengrass)、aws-ec2-image-builder(EC2 Image Builder)。A135〜A137はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(729ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2027-01-01
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-wickr(Wickr)、aws-s3-object-lock(S3 Object Lock)、aws-cloudfront-edge-compute(CloudFrontのエッジ処理)。A138〜A140はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(732ページ生成)、docs内の内部リンク切れ0(search.html除く)
