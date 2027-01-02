@@ -14,7 +14,7 @@ UNITS = [
       "対応する形式の一覧や料金の細部は、公式で確認する"],
      ["「組織内でパッケージ(依存ライブラリ)を保管・共有する」=CodeArtifact",
       "「ソースコードを管理する」「ビルドする」は別のサービス(Code系)、と区別する"],
-     [("aws-code-family", "Code系サービスの全体像"), ("aws-iam-policies", "IAMのポリシー"), ("aws-devops-guru", "Amazon DevOps Guru")],
+     [("aws-code-family", "Code系サービスの全体像"), ("aws-iam-policy-reading", "IAMポリシーの読み方"), ("aws-devops-guru", "Amazon DevOps Guru")],
      [("組織内でソフトウェアのパッケージを保管・共有するサービスは。", "AWS CodeArtifact"),
       ("CodeArtifactへのアクセスを制御する仕組みは。", "IAM")]),
     ("aws-codeguru", "Amazon CodeGuru", 3,

@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Base64の仕組み|3バイトを4文字に</title><meta name="description" content="Base64が、3バイトを4つの6ビットに分けて文字に対応させる仕組みと、データが約3分の1増える理由を解説します。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/base64-tools/how.html"><meta property="og:title" content="Base64の仕組み|3バイトを4文字に"><meta property="og:description" content="Base64が、3バイトを4つの6ビットに分けて文字に対応させる仕組みと、データが約3分の1増える理由を解説します。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/base64-tools/how.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">Base64変換ツールと仕組みの解説</a><nav><a href="encode.html">エンコード</a><a href="decode.html">デコード</a><a href="urlsafe.html">URL用形式</a><a href="how.html">仕組み</a><a href="table.html">変換表</a><a href="not-encryption.html">暗号との違い</a><a href="uses.html">使われ方</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>Base64の仕組み</h1><p>コンピューターのデータは、8ビットのかたまり(バイト)の並びです。Base64は、この並びを、64種類の文字だけで表し直す方法です。</p><h2>変換の手順</h2><ol><li>データを3バイト(24ビット)ずつに区切る</li><li>24ビットを、6ビットずつ4つに分ける(6ビットは0〜63の数)</li><li>それぞれの数を、<a href='table.html'>変換表</a>の文字に置き換える</li><li>最後の区切りが3バイトに満たないときは、足りない分を <code>=</code> で埋める(パディング)</li></ol><h2>例: 「Man」</h2><table><tr><th>文字</th><td>M</td><td>a</td><td>n</td></tr><tr><th>バイト(2進数)</th><td>01001101</td><td>01100001</td><td>01101110</td></tr></table><p>つなげると <code>010011010110000101101110</code>。6ビットずつに分けると <code>010011</code> <code>010110</code> <code>000101</code> <code>101110</code>、つまり 19, 22, 5, 46。変換表で対応させると <code>TWFu</code> になります。</p><h2>サイズの増え方</h2><p>3バイトが4文字になるので、データ量はおよそ4/3倍(約33%増)になります。パディングや、改行を入れる形式では、さらに少し増えます。</p><h2>パディングの数</h2><ul><li>元のバイト数が3の倍数 → <code>=</code> なし</li><li>あまりが1バイト → <code>==</code></li><li>あまりが2バイト → <code>=</code></li></ul><p class='note'>規格によっては、76文字ごとに改行を入れるなどの決まりがあります。詳細は公式の規格で確認してください。</p></main>
+<footer><p>本サイトの結果は概算・目安です。Base64の細部(改行の入れ方、パディングの扱いなど)は、使うシステムや規格で異なることがあります。実際の仕様は、公式の規格書や各サービスの案内で確認してください。変換はブラウザの中だけで行われ、入力した内容は送信されません。</p><p>最終更新: 2027-01-02</p></footer></body></html>

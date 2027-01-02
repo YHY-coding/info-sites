@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Base64変換ツールと仕組みの解説</title><meta name="description" content="文字列とBase64の相互変換を、ブラウザの中だけで行えます。Base64の仕組みや、暗号化との違いも解説します。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/base64-tools/index.html"><meta property="og:title" content="Base64変換ツールと仕組みの解説"><meta property="og:description" content="文字列とBase64の相互変換を、ブラウザの中だけで行えます。Base64の仕組みや、暗号化との違いも解説します。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/base64-tools/index.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">Base64変換ツールと仕組みの解説</a><nav><a href="encode.html">エンコード</a><a href="decode.html">デコード</a><a href="urlsafe.html">URL用形式</a><a href="how.html">仕組み</a><a href="table.html">変換表</a><a href="not-encryption.html">暗号との違い</a><a href="uses.html">使われ方</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>Base64変換ツールと仕組みの解説</h1><p>Base64は、バイトの並びを、英数字と記号だけの文字列で表す方法です。変換はブラウザの中だけで行われ、入力は外部に送信されません。</p><div class='card'><a href='encode.html'><strong>Base64エンコード</strong></a><br>文字列を、Base64の文字列に変換する</div><div class='card'><a href='decode.html'><strong>Base64デコード</strong></a><br>Base64の文字列を、元の文字列に戻す</div><h2>解説</h2><ul class='links'><li><a href='urlsafe.html'>URL用の形式(Base64URL)</a></li><li><a href='how.html'>Base64の仕組み</a></li><li><a href='table.html'>変換表</a></li><li><a href='not-encryption.html'>エンコード・暗号化・ハッシュの違い</a></li><li><a href='uses.html'>Base64の使われ方</a></li><li><a href='terms.html'>用語集</a></li><li><a href='faq.html'>よくある質問</a></li></ul></main>
+<footer><p>本サイトの結果は概算・目安です。Base64の細部(改行の入れ方、パディングの扱いなど)は、使うシステムや規格で異なることがあります。実際の仕様は、公式の規格書や各サービスの案内で確認してください。変換はブラウザの中だけで行われ、入力した内容は送信されません。</p><p>最終更新: 2027-01-02</p></footer></body></html>

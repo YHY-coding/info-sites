@@ -598,3 +598,9 @@
 - AWS: aws-codeartifact(CodeArtifact)、aws-codeguru(CodeGuru)、aws-customer-carbon-footprint(Customer Carbon Footprint Tool)。A141〜A143はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(736ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2027-01-02(週次サイト追加)
+- 追加slug: base64-tools(Base64変換ツールと仕組みの解説)
+- ページ数: 10(index、エンコード、デコード、URL用形式、仕組み、変換表、暗号との違い、使われ方、用語集、FAQ)
+- 確認: Python基準実装とブラウザJS(node)の結果が一致(エンコード840ケース・デコード15ケース、不正入力の拒否も一致)
+- 確認: build.py エラーなし(746ページ生成)、docs内の内部リンク切れ0。既存のAWSページ1件の関連リンク(aws-iam-policies→aws-iam-policy-reading)の切れを、units_extra側で修正

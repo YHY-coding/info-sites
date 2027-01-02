@@ -1,0 +1,21 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Base64のよくある質問</title><meta name="description" content="Base64は暗号化か、なぜ末尾に=が付くか、日本語はどう扱うかなど、よくある疑問に答えます。"><link rel="canonical" href="https://yhy-coding.github.io/info-sites/base64-tools/faq.html"><meta property="og:title" content="Base64のよくある質問"><meta property="og:description" content="Base64は暗号化か、なぜ末尾に=が付くか、日本語はどう扱うかなど、よくある疑問に答えます。"><meta property="og:type" content="article"><meta property="og:url" content="https://yhy-coding.github.io/info-sites/base64-tools/faq.html"><meta property="og:locale" content="ja_JP"><meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#fff;--fg:#1c2330;--sub:#5b6577;--line:#e3e7ee;--acc:#1d5fd1;--card:#f6f8fb}
+@media(prefers-color-scheme:dark){:root{--bg:#10151d;--fg:#e8ecf3;--sub:#9aa5b8;--line:#243044;--acc:#6ea2ff;--card:#171e2a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.8 -apple-system,"Hiragino Sans","Noto Sans JP",sans-serif}
+header,main,footer{max-width:760px;margin:0 auto;padding:0 16px}
+header{padding-top:16px;padding-bottom:8px;border-bottom:1px solid var(--line)}
+header a.logo{font-weight:700;color:var(--fg);text-decoration:none;font-size:1.1rem}
+nav a{margin-right:14px;font-size:.9rem;color:var(--sub);text-decoration:none}
+main{padding-top:20px;padding-bottom:32px}h1{font-size:1.5rem;line-height:1.4}h2{font-size:1.2rem;margin-top:2rem;border-left:4px solid var(--acc);padding-left:10px}
+a{color:var(--acc)}table{border-collapse:collapse;width:100%;font-size:.95rem}td,th{border:1px solid var(--line);padding:6px 10px;text-align:left}th{background:var(--card)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:14px 0}
+.note{font-size:.85rem;color:var(--sub)}input,select,button{font:inherit;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg)}
+button{background:var(--acc);color:#fff;border:0;cursor:pointer}.big{font-size:1.6rem;font-weight:700}
+ul.links{padding-left:1.2rem}footer{border-top:1px solid var(--line);padding-top:14px;padding-bottom:30px;font-size:.82rem;color:var(--sub)}
+</style></head><body>
+<header><a class="logo" href="index.html">Base64変換ツールと仕組みの解説</a><nav><a href="encode.html">エンコード</a><a href="decode.html">デコード</a><a href="urlsafe.html">URL用形式</a><a href="how.html">仕組み</a><a href="table.html">変換表</a><a href="not-encryption.html">暗号との違い</a><a href="uses.html">使われ方</a><a href="terms.html">用語</a><a href="faq.html">FAQ</a></nav></header>
+<main><h1>よくある質問</h1><h2>Base64は暗号化ですか?</h2><p>いいえ。誰でも元に戻せる変換で、秘密を守る力はありません。<a href='not-encryption.html'>違いの解説</a>を見てください。</p><h2>なぜ末尾に = が付くのですか?</h2><p>元のバイト数が3の倍数でないとき、長さをそろえるための詰め物です。<a href='how.html'>仕組み</a>を見てください。</p><h2>日本語はどうなりますか?</h2><p>このサイトのツールは、文字をUTF-8のバイトにしてから変換します。相手のシステムが別の文字コードを使っている場合、結果が一致しないことがあります。</p><h2>デコードすると文字化けします</h2><p>元のデータが文字ではなくバイナリ(画像など)か、UTF-8以外の文字コードの可能性があります。文字として読めないときは、このサイトは16進数で表示します。</p><h2>入力した内容は送信されますか?</h2><p>いいえ。処理はブラウザの中だけで行われます。</p><h2>+ と - のどちらを使いますか?</h2><p>相手の取り決め次第です。<a href='urlsafe.html'>URL用の形式</a>を見てください。</p></main>
+<footer><p>本サイトの結果は概算・目安です。Base64の細部(改行の入れ方、パディングの扱いなど)は、使うシステムや規格で異なることがあります。実際の仕様は、公式の規格書や各サービスの案内で確認してください。変換はブラウザの中だけで行われ、入力した内容は送信されません。</p><p>最終更新: 2027-01-02</p></footer></body></html>
