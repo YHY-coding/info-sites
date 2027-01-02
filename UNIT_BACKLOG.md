@@ -276,3 +276,6 @@
 | A138 | AWS Wickr | 完了(2027-01-01) |
 | A139 | S3 Object Lock | 完了(2027-01-01) |
 | A140 | CloudFrontのエッジ処理(Lambda@EdgeとCloudFront Functions) | 完了(2027-01-01) |
+| A141 | AWS CodeArtifact | 完了(2027-01-02) |
+| A142 | Amazon CodeGuru | 完了(2027-01-02) |
+| A143 | AWS Customer Carbon Footprint Tool | 完了(2027-01-02) |

@@ -592,3 +592,9 @@
 - AWS: aws-wickr(Wickr)、aws-s3-object-lock(S3 Object Lock)、aws-cloudfront-edge-compute(CloudFrontのエッジ処理)。A138〜A140はバックログ末尾に新規テーマとして追加
 - 追加: 3ページ、4択問題3問
 - 確認: build.py エラーなし(732ページ生成)、docs内の内部リンク切れ0(search.html除く)
+
+## 2027-01-02
+- ITパスポート: バックログ全件完了のため追加なし
+- AWS: aws-codeartifact(CodeArtifact)、aws-codeguru(CodeGuru)、aws-customer-carbon-footprint(Customer Carbon Footprint Tool)。A141〜A143はバックログ末尾に新規テーマとして追加
+- 追加: 3ページ、4択問題3問
+- 確認: build.py エラーなし(736ページ生成)、docs内の内部リンク切れ0(search.html除く)

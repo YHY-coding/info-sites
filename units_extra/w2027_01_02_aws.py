@@ -1,0 +1,57 @@
+"""AWS 追加単元(2027-01-02)。独自の言い回しで作成。"""
+
+META = dict(append_to="aws")
+DOMAINS = {}
+
+UNITS = [
+    ("aws-codeartifact", "AWS CodeArtifact", 3,
+     "ソフトウェアの部品(パッケージ)を、組織の中で安全に保管・配布するリポジトリサービス。",
+     "社内専用の部品倉庫を作り、必要な部品はそこから取り出して使うようなもの。",
+     ["AWS CodeArtifact: ライブラリなどのパッケージを、組織内で保管・共有するマネージドサービス",
+      "npmやMavenなど、広く使われるパッケージ形式に対応する",
+      "外部の公開リポジトリを経由して取得することもでき、利用するパッケージを組織で管理しやすくなる",
+      "アクセスはIAMで制御でき、ビルドやデプロイの仕組みと組み合わせて使われる",
+      "対応する形式の一覧や料金の細部は、公式で確認する"],
+     ["「組織内でパッケージ(依存ライブラリ)を保管・共有する」=CodeArtifact",
+      "「ソースコードを管理する」「ビルドする」は別のサービス(Code系)、と区別する"],
+     [("aws-code-family", "Code系サービスの全体像"), ("aws-iam-policies", "IAMのポリシー"), ("aws-devops-guru", "Amazon DevOps Guru")],
+     [("組織内でソフトウェアのパッケージを保管・共有するサービスは。", "AWS CodeArtifact"),
+      ("CodeArtifactへのアクセスを制御する仕組みは。", "IAM")]),
+    ("aws-codeguru", "Amazon CodeGuru", 3,
+     "機械学習を使って、コードの問題点の指摘や、実行時の性能改善の提案をするサービス。",
+     "経験豊富な先輩が、書いたコードを読んで気づきを添えてくれるようなもの。",
+     ["Amazon CodeGuru: コードレビューの支援と、アプリの性能分析を行うサービス",
+      "CodeGuru Reviewer: ソースコードを解析し、不具合につながりやすい点を指摘する",
+      "CodeGuru Profiler: 実行中のアプリを分析し、時間を消費している箇所を見つける",
+      "指摘はあくまで提案であり、最終的な判断は開発者が行う",
+      "対応する言語や提供状況は変わることがあるため、公式で確認する"],
+     ["「コードの問題点を自動で指摘する」「性能のボトルネックを見つける」=CodeGuru",
+      "「運用中の異常を検知する」=DevOps Guru、と区別する"],
+     [("aws-code-family", "Code系サービスの全体像"), ("aws-devops-guru", "Amazon DevOps Guru"), ("aws-xray-tracing", "X-Rayとトレーシング")],
+     [("機械学習でコードの問題点を指摘するサービスは。", "Amazon CodeGuru"),
+      ("実行中のアプリの、時間を消費している箇所を見つける機能は。", "CodeGuru Profiler")]),
+    ("aws-customer-carbon-footprint", "AWS Customer Carbon Footprint Tool", 3,
+     "AWSの利用に伴う、炭素排出量の推定を確認できるツール。",
+     "電気の使用量明細のように、クラウド利用の環境への負荷を見える化する家計簿のようなもの。",
+     ["AWS Customer Carbon Footprint Tool: 自分のAWS利用に関する、炭素排出量の推定を確認できる",
+      "環境への負荷を把握し、報告や改善の検討の材料にできる",
+      "Well-Architectedの「サステナビリティ」の柱と結びつけて理解するとよい",
+      "算出方法や表示される期間の細部は、公式で確認する"],
+     ["「AWS利用による炭素排出量を確認する」=Customer Carbon Footprint Tool",
+      "「費用を確認する」=Cost Explorerなど、と区別する"],
+     [("aws-well-architected-six-pillars", "Well-Architectedの6本柱"), ("aws-cost-explorer-budgets", "Cost ExplorerとBudgets"), ("aws-global-infra", "グローバルインフラ")],
+     [("AWS利用に伴う炭素排出量の推定を確認できるツールは。", "AWS Customer Carbon Footprint Tool"),
+      ("このツールと関係が深いWell-Architectedの柱は。", "サステナビリティ")]),
+]
+
+QUIZ = [
+    ("組織内で、ライブラリなどのパッケージを保管して共有したい。向くサービスはどれか。",
+     ["AWS CodeArtifact", "AWS Ground Station", "Amazon Braket", "AWS Wickr"], 0,
+     "AWS CodeArtifactは、パッケージを組織内で保管・共有するマネージドなリポジトリサービス。"),
+    ("機械学習を使い、コードの問題点の指摘や性能改善の提案を受けたい。向くサービスはどれか。",
+     ["Amazon CodeGuru", "AWS Snowball", "Amazon Lex", "AWS Cloud Map"], 0,
+     "Amazon CodeGuruは、コードレビューの支援(Reviewer)と性能分析(Profiler)を行う。"),
+    ("AWS利用に伴う炭素排出量の推定を確認したい。使うものはどれか。",
+     ["AWS Customer Carbon Footprint Tool", "AWS Batch", "Amazon Keyspaces", "AWS Transfer Family"], 0,
+     "Customer Carbon Footprint Toolは、AWS利用に伴う炭素排出量の推定を確認するためのツール。"),
+]
